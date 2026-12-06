@@ -403,11 +403,6 @@ export const cloverItemMap: CloverSlot[] = [
   { site: "gateau-red-velvet", clover: "Z68DXWMMA7B6W", cloverName: "Gâteau Red Velvet" },
   { site: "cheesecake-fraise", clover: "7BD48QYNE30F6", cloverName: "Cheesecake Fraise" },
   { site: "cheesecake-oreo", clover: "9BH4C37D32D98", cloverName: "Cheesecake Oreo" },
-  {
-    site: "cheesecake-chocolat-chips",
-    clover: "XKXMJ1EQ0XT9T",
-    cloverName: "Cheesecake CHOCOLAT CHIPS",
-  },
   { site: "cheesecake-amaretto", clover: "CN917JJCM514Y", cloverName: "Cheesecake Amaretto" },
   { site: "cheesecake-pistache", clover: "6JV0JDXBMS79A", cloverName: "Cheesecake Pistache" },
   { site: "crepe", clover: "FM3GRQBRXJT5M", cloverName: "Crêpe" },
@@ -425,6 +420,5 @@ export const cloverItemMap: CloverSlot[] = [
   { site: "1-pilon-de-poulet", clover: "DMC178ED7GTPC", cloverName: "(1) PILON DE POULET" },
   { site: "1-ail-de-poulet", clover: "9YX4SG4B5KGPC", cloverName: "(1) AIL DE POULET" },
   { site: "salade-de-choux", clover: "YR956YC5NHQQG", cloverName: "SALADE DE CHOUX" },
-  { site: "clean-water", clover: "6W5G1JHJB5P8P", cloverName: "CLEAN WATER" },
   { site: "2-fromage-feta", clover: "SH6288Z189A7W", cloverName: "(2) FROMAGE FETA" },
 ];

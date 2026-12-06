@@ -3738,32 +3738,6 @@
     "ZPSMN33G65MMP"
    ],
    "available": true
-  },
-  {
-   "id": "6W5G1JHJB5P8P",
-   "name": "CLEAN WATER",
-   "price": 42,
-   "description": null,
-   "categoryIds": [
-    "27S80B76DAEWJ"
-   ],
-   "modifierGroupIds": [],
-   "available": false
-  },
-  {
-   "id": "XKXMJ1EQ0XT9T",
-   "name": "Cheesecake CHOCOLAT CHIPS",
-   "price": 825,
-   "description": "Cheesecake Biscuits. Choisissez 1 morceau ou gâteau complet. Extra coulis et garnitures disponibles.",
-   "categoryIds": [
-    "A2V1YG81E2CYY"
-   ],
-   "modifierGroupIds": [
-    "RTF1T0AZ71C4M",
-    "0QTVQ1WTDPX1C",
-    "78WHGYVS6KC46"
-   ],
-   "available": false
   }
  ],
  "modifierGroups": [

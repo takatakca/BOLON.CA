@@ -237,6 +237,12 @@ describe("site slot -> Clover item map", () => {
       "tacos-haricots-noir",
       "1-ail-de-poulet",
       "salade-de-choux",
+      // The ids keep « boisson » (stable slugs); the names now say « breuvage ».
+      "trio-2-cheeseburger-6-ailes-de-poulet-boisson-gazeus",
+      "trio-5-burger-poulet-6-ailes-de-poulet-boisson-gazeu",
+      "trio-4-2-burgers-poulet-frite-boisson-gazeuse",
+      "trio-1-2-hamburgers-frite-boisson-gazeuse",
+      "trio-3-cheeseburger-double-rondelles-d-oignon-boisso",
     ];
     const drift = generatedItems.filter(
       (i) => !corrected.includes(i.id) && siteSlug(i.nameFr) !== i.id,
@@ -248,8 +254,9 @@ describe("site slot -> Clover item map", () => {
 describe("Clover inventory rules", () => {
   it("never lets a staff-only, in-store or archived category into the snapshot", () => {
     expect(cloverSnapshot.categories.some((c) => INTERNAL_CATEGORY.test(c.name))).toBe(false);
-    // 176 sold in Clover + 2 mapped items Clover stopped selling, kept unavailable.
-    expect(cloverSnapshot.items).toHaveLength(178);
+    // 176 sold in Clover + 2 mapped items Clover stopped selling, kept unavailable; minus CLEAN WATER and
+    // Cheesecake CHOCOLAT CHIPS, removed by the v3 catalogue.
+    expect(cloverSnapshot.items).toHaveLength(176);
     expect(cloverSnapshot.categories).toHaveLength(18);
   });
 

@@ -35,8 +35,8 @@ export function StoryBand() {
           </h2>
           <p className="mt-3 max-w-xl text-sm text-muted-foreground">
             {t(
-              "Café Bolon cooks Latin American-inspired bites in Notre-Dame-de-Grâce and in Saint-Léonard, every day from 11 a.m. to 11 p.m.",
-              "Café Bolon prépare des bouchées d'inspiration latino-américaine à Notre-Dame-de-Grâce et à Saint-Léonard, tous les jours de 11 h à 23 h.",
+              "Café Bolon cooks Latin American-inspired bites (empanadas, nachos, quesadillas, burritos, tacos) in Notre-Dame-de-Grâce and in Saint-Léonard, every day from 11 a.m. to 11 p.m.",
+              "Café Bolon prépare des bouchées d'inspiration latino-américaine (empanadas, nachos, quesadillas, burritos, tacos) à Notre-Dame-de-Grâce et à Saint-Léonard, tous les jours de 11 h à 23 h.",
             )}
           </p>
           <Link
