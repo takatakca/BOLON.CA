@@ -1,0 +1,49 @@
+{
+  "_source": "COMPANY-INFORMATION.md v3 (2026-10-31) — fichier maître. En cas de divergence, ce fichier de données se corrige d'après le maître, jamais l'inverse.",
+  "brand": {
+    "name": "Café Bolon",
+    "domain": "bolon.ca",
+    "publicGroupName": "Groupe TAKATAK",
+    "phone": "+1 450-999-4999",
+    "phoneDisplay": "450-999-4999",
+    "foundingYear": 2019,
+    "description": "Café Bolon — bouchées d'inspiration latino-américaine : empanadas, tacos, nachos. Sur place, pour emporter et en livraison à Montréal."
+  },
+  "locations": [
+    {
+      "id": "saint-leonard",
+      "name": "Café Bolon Saint-Léonard",
+      "street": "5839 rue Jean-Talon E",
+      "city": "Montréal",
+      "province": "QC",
+      "postalCode": "H1S 1M4",
+      "neighbourhood": "Saint-Léonard",
+      "hours": { "open": "11:00", "close": "23:00", "days": "tous les jours" },
+      "publish": true
+    },
+    {
+      "id": "ndg",
+      "name": "Café Bolon NDG",
+      "street": "6280 av. Somerled",
+      "city": "Montréal",
+      "province": "QC",
+      "postalCode": "H3X 2B6",
+      "neighbourhood": "Notre-Dame-de-Grâce",
+      "hours": { "open": "11:00", "close": "23:00", "days": "tous les jours" },
+      "publish": true,
+      "_note": "Horaire général du maître (11:00–23:00). L'exception 16:00–3:00 vaut pour PPP NDG seulement. Voir docs/BLOCAGES.md #2."
+    },
+    {
+      "id": "hochelaga",
+      "name": "Café Bolon Hochelaga",
+      "street": "3583 rue Sainte-Catherine E",
+      "city": "Montréal",
+      "province": "QC",
+      "postalCode": "H1W 2E6",
+      "neighbourhood": "Hochelaga-Maisonneuve",
+      "hours": null,
+      "publish": false,
+      "_note": "Non publié : statut « en pause » vs « fermé » non tranché par Matt/Pierre. Voir docs/BLOCAGES.md #3."
+    }
+  ]
+}
