@@ -23,6 +23,7 @@ import { Route as GiftCardsRouteImport } from './routes/gift-cards'
 import { Route as HealthzRouteImport } from './routes/healthz'
 import { Route as HelpRouteImport } from './routes/help'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as MealListingRouteImport } from './routes/meal-listing'
 import { Route as MenuRouteImport } from './routes/menu'
 import { Route as OffersRouteImport } from './routes/offers'
 import { Route as OrderRouteImport } from './routes/order'
@@ -135,6 +136,11 @@ const HelpRoute = HelpRouteImport.update({
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MealListingRoute = MealListingRouteImport.update({
+  id: '/meal-listing',
+  path: '/meal-listing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MenuRoute = MenuRouteImport.update({
@@ -370,6 +376,7 @@ export interface FileRoutesByFullPath {
   '/healthz': typeof HealthzRoute
   '/help': typeof HelpRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/meal-listing': typeof MealListingRoute
   '/menu': typeof MenuRoute
   '/offers': typeof OffersRoute
   '/order': typeof OrderRoute
@@ -429,6 +436,7 @@ export interface FileRoutesByTo {
   '/healthz': typeof HealthzRoute
   '/help': typeof HelpRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/meal-listing': typeof MealListingRoute
   '/menu': typeof MenuRoute
   '/offers': typeof OffersRoute
   '/order': typeof OrderRoute
@@ -487,6 +495,7 @@ export interface FileRoutesById {
   '/healthz': typeof HealthzRoute
   '/help': typeof HelpRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/meal-listing': typeof MealListingRoute
   '/menu': typeof MenuRoute
   '/offers': typeof OffersRoute
   '/order': typeof OrderRoute
@@ -548,6 +557,7 @@ export interface FileRouteTypes {
     | '/healthz'
     | '/help'
     | '/llms.txt'
+    | '/meal-listing'
     | '/menu'
     | '/offers'
     | '/order'
@@ -607,6 +617,7 @@ export interface FileRouteTypes {
     | '/healthz'
     | '/help'
     | '/llms.txt'
+    | '/meal-listing'
     | '/menu'
     | '/offers'
     | '/order'
@@ -664,6 +675,7 @@ export interface FileRouteTypes {
     | '/healthz'
     | '/help'
     | '/llms.txt'
+    | '/meal-listing'
     | '/menu'
     | '/offers'
     | '/order'
@@ -724,6 +736,7 @@ export interface RootRouteChildren {
   HealthzRoute: typeof HealthzRoute
   HelpRoute: typeof HelpRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  MealListingRoute: typeof MealListingRoute
   MenuRoute: typeof MenuRoute
   OffersRoute: typeof OffersRoute
   OrderRoute: typeof OrderRoute
@@ -863,6 +876,13 @@ declare module '@tanstack/react-router' {
       path: '/llms.txt'
       fullPath: '/llms.txt'
       preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/meal-listing': {
+      id: '/meal-listing'
+      path: '/meal-listing'
+      fullPath: '/meal-listing'
+      preLoaderRoute: typeof MealListingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/menu': {
@@ -1210,6 +1230,7 @@ const rootRouteChildren: RootRouteChildren = {
   HealthzRoute: HealthzRoute,
   HelpRoute: HelpRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  MealListingRoute: MealListingRoute,
   MenuRoute: MenuRoute,
   OffersRoute: OffersRoute,
   OrderRoute: OrderRoute,

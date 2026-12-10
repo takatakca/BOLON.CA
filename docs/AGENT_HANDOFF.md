@@ -1,5 +1,7 @@
 # Passation — Café Bolon (2026-12-09) — Taktak
 
+**Mise à jour du 10 décembre.** Consulter en premier la [relève Café Bolon](RELEVE-2026-12-10-CAFE-BOLON.md) et le [rapprochement des 198 articles](RAPPROCHEMENT-CLOVER-2026-12-10.csv). Les notes ci-dessous décrivent la situation du 9 décembre.
+
 ## Reste bloqué (décision ou fourniture de Matt)
 1. Logo officiel (aucun fichier dans le dépôt ni Drive) ; monogramme « CB » provisoire.
 2. Vraies photos Café Bolon : tout le site (menu Clover, accueil, pages) montre « PHOTO À VENIR » ; déposer les photos dans `public/menu/clover/<id>-400.webp` et `-1200.webp` (pages about, careers, franchise, accueil, menu).

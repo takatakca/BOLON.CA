@@ -66,22 +66,22 @@ Promo Pizza,2 Pizzas COMBO DELUXE — 2x Large,4395,2 Pizzas COMBO DELUXE — 2x
 Menu promotionnel,"Promo — Une pizza large 14"" (emporter seulement)",1699,"Pour emporter seulement — Une pizza large 14""",696VG01EBK32A,1699,Libellé promotionnel et prix concordants
 Menu promotionnel,Promo — Repas familial (emporter seulement),4099,Repas familial,MWN740SNJ96GG,4099,Libellé promotionnel et prix concordants
 Menu promotionnel,Promo — Super familial (emporter seulement),5999,Super familial,ZR8WS5W7FT1NA,5999,Libellé promotionnel et prix concordants
-Sous-Marins,"Sous-marin Pepperoni — 7""",900,,,,À rapprocher
-Sous-Marins,"Sous-marin Pepperoni — 14""",1600,,,,À rapprocher
-Sous-Marins,"Sous-marin Shawarma — 7""",950,,,,À rapprocher
-Sous-Marins,"Sous-marin Shawarma — 14""",1750,,,,À rapprocher
-Sous-Marins,"Sous-marin Shish Taouk — 7""",950,,,,À rapprocher
-Sous-Marins,"Sous-marin Shish Taouk — 14""",1750,,,,À rapprocher
-Sous-Marins,"Sous-marin Steak — 7""",935,,,,À rapprocher
-Sous-Marins,"Sous-marin Steak — 14""",1675,,,,À rapprocher
-Sous-Marins,"Sous-marin Poulet — 7""",935,,,,À rapprocher
-Sous-Marins,"Sous-marin Poulet — 14""",1675,,,,À rapprocher
-Sous-Marins,"Sous-marin Gyros — 7""",935,,,,À rapprocher
-Sous-Marins,"Sous-marin Gyros — 14""",1675,,,,À rapprocher
-Sous-Marins,"Sous-marin Tacos — 7""",935,,,,À rapprocher
-Sous-Marins,"Sous-marin Tacos — 14""",1675,,,,À rapprocher
-Sous-Marins,"Sous-marin Végétarienne — 7""",900,,,,À rapprocher
-Sous-Marins,"Sous-marin Végétarienne — 14""",1600,,,,À rapprocher
+Sous-Marins,"Sous-marin Pepperoni — 7""",900,"Sous-marin Pepperoni — 7""",X2501K0GG3NEM,900,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Pepperoni — 14""",1600,"Sous-marin Pepperoni — 14""",X2501K0GG3NEM,1600,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Shawarma — 7""",950,"Sous-marin Shawarma — 7""",DMXXWSMB26250,950,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Shawarma — 14""",1750,"Sous-marin Shawarma — 14""",DMXXWSMB26250,1750,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Shish Taouk — 7""",950,"Sous-marin Shish Taouk — 7""",8QY1VZ96HGJKR,950,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Shish Taouk — 14""",1750,"Sous-marin Shish Taouk — 14""",8QY1VZ96HGJKR,1750,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Steak — 7""",935,"Sous-marin Steak — 7""",81JCAM9M1V9QJ,935,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Steak — 14""",1675,"Sous-marin Steak — 14""",81JCAM9M1V9QJ,1675,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Poulet — 7""",935,"Sous-marin Poulet — 7""",0Z5KZ937VXPGW,935,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Poulet — 14""",1675,"Sous-marin Poulet — 14""",0Z5KZ937VXPGW,1675,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Gyros — 7""",935,"Sous-marin Gyros — 7""",YVZKRHA5SZWCP,935,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Gyros — 14""",1675,"Sous-marin Gyros — 14""",YVZKRHA5SZWCP,1675,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Tacos — 7""",935,"Sous-marin Tacos — 7""",9CJ0N85E1WPNY,935,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Tacos — 14""",1675,"Sous-marin Tacos — 14""",9CJ0N85E1WPNY,1675,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Végétarienne — 7""",900,"Sous-marin Végétarienne — 7""",Z2T5680QW33EA,900,Format sélectionnable sur la fiche du sous-marin
+Sous-Marins,"Sous-marin Végétarienne — 14""",1600,"Sous-marin Végétarienne — 14""",Z2T5680QW33EA,1600,Format sélectionnable sur la fiche du sous-marin
 FRITES/POUTINES,Frites Maison,449,Frites Maison,N27C2RAXVV4Y8,449,Libellé normalisé
 FRITES/POUTINES,Poutine classique,699,Poutine classique,7BF0CQ2WDEY2R,699,Libellé normalisé
 FRITES/POUTINES,Poutine Tacos,900,Poutine Tacos,BGMKG4QVXZXV2,900,Libellé normalisé
@@ -171,8 +171,8 @@ Desserts,Cheesecake Amaretto,825,Cheesecake Amaretto,CN917JJCM514Y,825,Libellé 
 Desserts,Cheesecake Pistache,825,Cheesecake Pistache,6JV0JDXBMS79A,825,Libellé normalisé
 Desserts,Crêpe,1000,Crêpe,FM3GRQBRXJT5M,1000,Libellé normalisé
 Desserts,Gaufre,1300,Gaufre,4RZHQEWZ5EZ8W,1300,Libellé normalisé
-Desserts,Gâteau entier — au choix,5895,,,,À rapprocher
-Desserts,Cheesecake entier — au choix,6000,,,,À rapprocher
+Desserts,Gâteau entier — au choix,5895,Gâteau Nutella | Gâteau Skor | Gâteau Oréo | Gâteau Citron | Gâteau Carotte | Gâteau Amaretto | Gâteau Ferrero Rocher | Gâteau Red Velvet,PKW78B88KZHPY | 9VT6C1M23DNAR | 9PZ89C9Y5VJA0 | QBQDDD7V8TG68 | T12CC1Z7W38ZM | XG8BV51VSMRG4 | E7T25Y1XPHN3A | Z68DXWMMA7B6W,5895,Option Gâteau Complet vérifiée pour chaque saveur
+Desserts,Cheesecake entier — au choix,6000,Cheesecake Fraise | Cheesecake Oreo | Cheesecake Amaretto | Cheesecake Pistache,7BD48QYNE30F6 | 9BH4C37D32D98 | CN917JJCM514Y | 6JV0JDXBMS79A,6658,Option Gâteau Complet vérifiée pour chaque saveur
 Breuvages,Slush,342,Slush,XBC44J0XGW846,342,Libellé normalisé
 Breuvages,Root Beer,300,Root Beer,BMVW3SX774K7G,300,Libellé normalisé
 Breuvages,7UP,300,7UP,96JJ7KK0059J6,300,Libellé normalisé

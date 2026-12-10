@@ -4,7 +4,7 @@
  */
 
 const TIMEOUT_MS = 12_000;
-export const COURIER_USER_AGENT = "PPPMTL/1.0 (+https://bolon.ca)";
+export const COURIER_USER_AGENT = "CafeBolon/1.0 (+https://bolon.ca)";
 
 export type JsonObject = Record<string, unknown>;
 

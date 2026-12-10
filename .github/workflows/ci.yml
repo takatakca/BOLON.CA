@@ -1,4 +1,4 @@
-name: PPPMTL CI
+name: Café Bolon CI
 
 on:
   push:
@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pppmtl-ci-${{ github.ref }}
+  group: cafe-bolon-ci-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
