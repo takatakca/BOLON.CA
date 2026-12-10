@@ -19,7 +19,8 @@ export const Route = createFileRoute("/account")({
       { name: "robots", content: "noindex" },
       {
         name: "description",
-        content: "Your Café Bolon NDG account: recent orders, rewards points, favourites and gift cards.",
+        content:
+          "Your Café Bolon NDG account: recent orders, rewards points, favourites and gift cards.",
       },
       { property: "og:title", content: "My Café Bolon Account" },
       { property: "og:description", content: "Recent orders, rewards, favourites and gift cards." },

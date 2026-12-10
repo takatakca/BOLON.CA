@@ -74,7 +74,11 @@ describe("hours and address", () => {
     expect(KITCHENS.ndg.street).toBe("6280 Av Somerled");
     expect(KITCHENS["st-leonard"].street).toBe("5839 Rue Jean-Talon E");
     const never = /24\s*h\b|24\s*\/\s*7|24-7|24 heures|24 hours|jour et nuit|day and night/i;
-    const text = [llmsTxt(bolon), JSON.stringify(brandSeo(bolon)), JSON.stringify(brandJsonLd(bolon))].join(" ");
+    const text = [
+      llmsTxt(bolon),
+      JSON.stringify(brandSeo(bolon)),
+      JSON.stringify(brandJsonLd(bolon)),
+    ].join(" ");
     expect(never.test(text)).toBe(false);
     expect(never.test(hubLlmsTxt())).toBe(false);
   });

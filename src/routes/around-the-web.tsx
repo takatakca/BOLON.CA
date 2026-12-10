@@ -10,10 +10,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { livePresence, type PresenceRecord } from "@/config/presence-directory";
 import { AroundHero } from "@/components/presence/around-hero";
 import { GoogleTrustCard } from "@/components/presence/google-trust-card";
-import {
-  PresenceIndexLink,
-  StandardPlatformCard,
-} from "@/components/presence/presence-cards";
+import { PresenceIndexLink, StandardPlatformCard } from "@/components/presence/presence-cards";
 import { getSummariesSync } from "@/lib/reputation/repositories";
 import { NDG_LOCATION_ID, restaurantLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";

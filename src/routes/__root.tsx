@@ -179,7 +179,7 @@ function pppHead() {
         href: appCss,
       },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
-      { rel: "apple-touch-icon", href: "/icons/ppp-512.png" },
+      { rel: "apple-touch-icon", href: "/icons/bolon-512.png" },
       { rel: "manifest", href: "/manifest.webmanifest" },
     ],
   };

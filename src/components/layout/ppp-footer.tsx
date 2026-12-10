@@ -201,7 +201,11 @@ function PPPOwnFooter() {
                   })
                 ) : (
                   <li className="text-sm text-muted-foreground">
-                    {t("Café Bolon Direct only", "Café Bolon Direct seulement", "Solo Café Bolon Direct")}
+                    {t(
+                      "Café Bolon Direct only",
+                      "Café Bolon Direct seulement",
+                      "Solo Café Bolon Direct",
+                    )}
                   </li>
                 )}
               </ul>

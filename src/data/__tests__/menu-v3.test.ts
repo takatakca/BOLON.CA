@@ -20,7 +20,8 @@ describe("Clover menu vs Catalogue produits maître v3", () => {
     for (const item of snapshot.items) {
       const ref = byName.get(norm(item.name));
       if (!ref || KNOWN_DIFFERENCES.has(norm(item.name))) continue;
-      if (item.price !== ref.shelfCents) wrong.push(`${item.name}: ${item.price} vs ${ref.shelfCents}`);
+      if (item.price !== ref.shelfCents)
+        wrong.push(`${item.name}: ${item.price} vs ${ref.shelfCents}`);
     }
     expect(wrong).toEqual([]);
   });

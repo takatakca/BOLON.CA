@@ -138,18 +138,18 @@ function ConnectPage() {
               ]
                 .filter((d): d is { name: string; href: string } => Boolean(d.href))
                 .map((d) => (
-                <li key={d.name}>
-                  <a
-                    href={d.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
-                  >
-                    {d.name}
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                </li>
-              ))}
+                  <li key={d.name}>
+                    <a
+                      href={d.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
+                    >
+                      {d.name}
+                      <ArrowUpRight className="h-4 w-4" />
+                    </a>
+                  </li>
+                ))}
             </ul>
           </div>
 

@@ -25,7 +25,8 @@ export const Route = createFileRoute("/franchise")({
       { property: "og:title", content: "Franchise With Café Bolon" },
       {
         property: "og:description",
-        content: "The brand, the food, the customer experience and the digital system behind Café Bolon.",
+        content:
+          "The brand, the food, the customer experience and the digital system behind Café Bolon.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

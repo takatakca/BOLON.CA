@@ -67,7 +67,10 @@ const roles = [
   {
     icon: Wrench,
     en: { t: "Management", d: "Shift leads and store management across Café Bolon locations." },
-    fr: { t: "Gestion", d: "Chefs de quart et gestion de commerce dans les emplacements Café Bolon." },
+    fr: {
+      t: "Gestion",
+      d: "Chefs de quart et gestion de commerce dans les emplacements Café Bolon.",
+    },
   },
 ];
 

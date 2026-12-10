@@ -133,14 +133,14 @@ describe("Interac e-Transfer (manual)", () => {
     });
     expect(order.paymentUrl ?? null).toBeNull();
     expect(calls.some((c) => c.url.includes("/checkouts"))).toBe(false);
-    // 2 × pita combo ($13.49 shelf, ×1.15 pickup = $15.51) + taxes on $31.02 + $3.00 tip.
-    expect(order.subtotal).toBe(3102);
+    // 2 × pita combo ($13.49 shelf price, same for pickup and delivery) + taxes on $26.98 + $3.00 tip.
+    expect(order.subtotal).toBe(2698);
     expect(order.interac!.amount).toBe(order.total);
-    expect(order.total).toBe(3102 + (order.tax ?? 0) + 300);
+    expect(order.total).toBe(2698 + (order.tax ?? 0) + 300);
     expect(order.interac!.lines).toEqual([
       expect.objectContaining({
         name: "2 × Pita / Wrap Mixte — Shish Taouk & Shawarma",
-        price: 3102,
+        price: 2698,
       }),
       { name: "Pourboire / Tip", price: 300 },
     ]);
@@ -170,7 +170,7 @@ describe("Interac e-Transfer (manual)", () => {
     expect(createBody.title).toMatch(/^🌐 Site web · BOL-[A-Z0-9]{5} · Marie · INTERAC$/);
     expect(createBody.note).toContain("PAYÉ EN LIGNE / PAID ONLINE (Interac");
     const lines = JSON.parse(calls.find((c) => c.url.includes("bulk_line_items"))!.body!);
-    expect(lines.items.map((l: { price: number }) => l.price)).toEqual([3102, 300]);
+    expect(lines.items.map((l: { price: number }) => l.price)).toEqual([2698, 300]);
     expect(prints()).toHaveLength(1);
     expect(getOrder(order.id)).toMatchObject({
       paymentStatus: "PAID",

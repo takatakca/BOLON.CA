@@ -104,14 +104,14 @@ const emptyOrdering: LocationOrdering = {
 };
 
 const WEEKHOURS: NonNullable<RestaurantLocation["openingHours"]> = {
-      monday: [{ opens: "11:00", closes: "23:00" }],
-      tuesday: [{ opens: "11:00", closes: "23:00" }],
-      wednesday: [{ opens: "11:00", closes: "23:00" }],
-      thursday: [{ opens: "11:00", closes: "23:00" }],
-      friday: [{ opens: "11:00", closes: "23:00" }],
-      saturday: [{ opens: "11:00", closes: "23:00" }],
-      sunday: [{ opens: "11:00", closes: "23:00" }],
-    };
+  monday: [{ opens: "11:00", closes: "23:00" }],
+  tuesday: [{ opens: "11:00", closes: "23:00" }],
+  wednesday: [{ opens: "11:00", closes: "23:00" }],
+  thursday: [{ opens: "11:00", closes: "23:00" }],
+  friday: [{ opens: "11:00", closes: "23:00" }],
+  saturday: [{ opens: "11:00", closes: "23:00" }],
+  sunday: [{ opens: "11:00", closes: "23:00" }],
+};
 
 const emptySocial: LocationSocial = { facebook: null, instagram: null, tiktok: null, x: null };
 

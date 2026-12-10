@@ -33,7 +33,7 @@ import {
   type CustomerSessionView,
 } from "@/lib/security/takatak-auth.functions";
 import { getInteracOption } from "@/lib/payments/interac.functions";
-import { selectionLabels } from "@/lib/cart";
+import { cartTotals, selectionLabels } from "@/lib/cart";
 import { menuRepository } from "@/lib/menu-repository";
 import {
   DELIVERY_FEE_CENTS,
@@ -44,7 +44,7 @@ import {
 import { canonicalUrl } from "@/config/site";
 import { track } from "@/lib/analytics";
 import { orderError, type OrderError } from "@/lib/orders/errors";
-import { DEFAULT_TIP_PERCENT, channelUnitCents, checkoutTotals } from "@/lib/pricing";
+import { DEFAULT_TIP_PERCENT, checkoutTotals } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/checkout")({
@@ -124,14 +124,7 @@ function CheckoutPage() {
   const delivery = mode === "delivery";
   const deliveryOpen = websiteDeliveryAt(location?.id);
   const area = deliveryAreaStatus(address);
-  // v3 channel price per unit (pickup ×1.15, delivery ×1.20), same rounding as the server.
-  const subtotalCents = cart.reduce(
-    (sum, l) =>
-      l.unitPrice === null
-        ? sum
-        : sum + channelUnitCents(Math.round(l.unitPrice * 100), delivery ? "DELIVERY" : "PICKUP") * l.quantity,
-    0,
-  );
+  const subtotalCents = Math.round(cartTotals(cart).knownSubtotal * 100);
   const totals = checkoutTotals({
     subtotal: subtotalCents,
     deliveryFee: delivery ? DELIVERY_FEE_CENTS : 0,
@@ -366,15 +359,10 @@ function CheckoutPage() {
           name: item ? (lang === "fr" ? item.nameFr : item.nameEn) : line.itemId,
           options: selectionLabels(item, line.selections ?? {}, lang === "fr"),
           instructions: line.instructions ?? "",
-          price:
-            line.unitPrice === null
-              ? null
-              : (channelUnitCents(Math.round(line.unitPrice * 100), delivery ? "DELIVERY" : "PICKUP") *
-                  line.quantity) /
-                100,
+          price: line.unitPrice === null ? null : line.unitPrice * line.quantity,
         };
       }),
-    [cart, lang, delivery],
+    [cart, lang],
   );
 
   const placeLabel = submitting

@@ -18,7 +18,8 @@ export const Route = createFileRoute("/account_/sign-in")({
       { title: "Sign in to Café Bolon | Café Bolon NDG" },
       {
         name: "description",
-        content: "Sign in to your Café Bolon account to reorder faster from Café Bolon Montreal in NDG.",
+        content:
+          "Sign in to your Café Bolon account to reorder faster from Café Bolon Montreal in NDG.",
       },
       { property: "og:title", content: "Sign in to Café Bolon" },
       { property: "og:description", content: "Reorder faster with your Café Bolon account." },

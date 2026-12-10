@@ -177,7 +177,10 @@ function AboutPage() {
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {openCount === 2
                   ? t("Two kitchens. One Café Bolon.", "Deux cuisines. Un seul Café Bolon.")
-                  : t("Café Bolon is growing across Montréal.", "Café Bolon grandit à travers Montréal.")}
+                  : t(
+                      "Café Bolon is growing across Montréal.",
+                      "Café Bolon grandit à travers Montréal.",
+                    )}
               </h2>
             </Reveal>
             <div className="mt-8 flex flex-col gap-px bg-border">
@@ -344,7 +347,9 @@ function AboutPage() {
           <div className="mx-auto max-w-[80rem] px-3 py-10 sm:px-6 lg:py-12">
             <Reveal className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <Eyebrow>{t("Find Café Bolon around the web", "Trouvez Café Bolon sur le web")}</Eyebrow>
+                <Eyebrow>
+                  {t("Find Café Bolon around the web", "Trouvez Café Bolon sur le web")}
+                </Eyebrow>
                 <h2 className="mt-2 font-display text-3xl uppercase leading-[0.9] sm:text-4xl">
                   {t("Where Café Bolon already lives", "Où Café Bolon est déjà présent")}
                 </h2>
@@ -397,7 +402,10 @@ function AboutPage() {
           />
           <CampaignPanel
             eyebrow={t("Careers", "Carrières")}
-            title={t("Build the next Café Bolon with us", "Bâtissez le prochain Café Bolon avec nous")}
+            title={t(
+              "Build the next Café Bolon with us",
+              "Bâtissez le prochain Café Bolon avec nous",
+            )}
             cta={t("See open roles", "Voir les postes")}
             to="/careers"
             image={crew}

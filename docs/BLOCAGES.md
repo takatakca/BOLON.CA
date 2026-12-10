@@ -29,7 +29,7 @@ Règle du maître : en cas de conflit de données, on ne tranche pas en silence 
 | 15 | Articles O'Œuf / Nutrition Shake | Ne vont pas sur le site Café Bolon. | Aucune. |
 | 16 | Réseaux sociaux, Yelp, TripAdvisor, applications de livraison | Aucun lien confirmé pour Café Bolon : tous nuls dans `src/config/external-presence.ts` plutôt que d'afficher ceux de PPP. | Matt confirme chaque lien. |
 | 17 | Base de données | PostgreSQL seulement (Coolify) ; les migrations sont dans `db/migrations`. Jamais appliquées d'ici. | Création de la base après le oui de Matt. |
-| 18 | `tsc` et 2 tests | 45 erreurs de type et 2 tests (`inputValidator`) hérités de pppmtl. | À corriger dans pppmtl ou ici (versions de TanStack). |
+| 18 | `tsc` et tests | Résolu : avec `bun install --frozen-lockfile`, `tsc` = 0 erreur, `vitest` = 286 réussis / 14 ignorés. L'ancien constat (45 erreurs, 2 échecs) venait d'une installation npm aux mauvaises versions. | Utiliser bun et `bun.lock`. |
 
 ## Ce qui n'a PAS été fait, volontairement
 

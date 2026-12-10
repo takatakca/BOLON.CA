@@ -102,7 +102,7 @@ async function quote(draft: UniversalOrderDraft): Promise<IntegrationResult<Orde
   if (cloverEnvironment() === "production" && source !== "live") {
     return { ok: false, code: "provider_error", message: "Live Clover inventory unavailable" };
   }
-  const priced = priceCloverCart(draftLines(draft), inventory, cloverSlotFor, draft.orderType);
+  const priced = priceCloverCart(draftLines(draft), inventory, cloverSlotFor);
   if (!priced.ok) return { ok: false, code: "invalid_request", message: priced.code };
   const { deliveryFee, tip } = extrasFor(draft);
   const taxes = taxesFor(priced.subtotal + deliveryFee, await taxRatesForCheckout());
@@ -166,7 +166,7 @@ async function priceDraft(
   if (cloverEnvironment() === "production" && source !== "live") {
     return orderFailure("provider_unavailable");
   }
-  const priced = priceCloverCart(draftLines(draft), inventory, cloverSlotFor, draft.orderType);
+  const priced = priceCloverCart(draftLines(draft), inventory, cloverSlotFor);
   if (!priced.ok) {
     // Which item or option the Clover menu no longer matches: the snapshot may need a refresh.
     logIntegrationEvent({

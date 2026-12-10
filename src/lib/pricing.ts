@@ -60,15 +60,8 @@ export function checkoutTotals(input: {
 }
 
 /**
- * Café Bolon channel prices (Catalogue produits maître v3): the shelf price is the in-store price; an order placed
- * on the site for pickup costs ×1.15 and for delivery ×1.20 (the delivery apps' own prices are already v3's
- * "Prix plateforme"). Rounded to the cent per unit, options included, so the page and the server always agree.
+ * Café Bolon prices (Catalogue produits maître v3 + COMPANY-INFORMATION.md): the shelf price (« affiche ») is what
+ * this site charges, for pickup and for delivery, and equals the Clover price. The ×1.20 (Uber / DoorDash delivery)
+ * and ×1.15 (DoorDash pickup) multipliers apply to the platform listings only, never to this site.
  */
-export const CHANNEL_MULTIPLIER = { PICKUP: 1.15, DELIVERY: 1.2 } as const;
-export type PricedOrderType = keyof typeof CHANNEL_MULTIPLIER;
-
-export function channelUnitCents(unitCents: number, orderType: string | undefined): number {
-  if (orderType === "DELIVERY") return Math.round(unitCents * CHANNEL_MULTIPLIER.DELIVERY);
-  if (orderType === "PICKUP") return Math.round(unitCents * CHANNEL_MULTIPLIER.PICKUP);
-  return unitCents;
-}
+export const PLATFORM_MULTIPLIER = { DELIVERY: 1.2, DOORDASH_PICKUP: 1.15 } as const;

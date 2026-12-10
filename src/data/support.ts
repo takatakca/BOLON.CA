@@ -341,7 +341,8 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "marketplace-vs-direct",
     category: "ordering",
-    questionEn: "What's the difference between Café Bolon Direct and ordering through a delivery app?",
+    questionEn:
+      "What's the difference between Café Bolon Direct and ordering through a delivery app?",
     questionFr: "Quelle est la différence entre Café Bolon Direct et une application de livraison?",
     answerEn:
       "Café Bolon Direct means you're ordering straight from this website or by phone — Café Bolon handles the whole order. Uber Eats, DoorDash and SkipTheDishes are separate marketplaces: they own the order, the courier and the refund process for anything placed through them.",

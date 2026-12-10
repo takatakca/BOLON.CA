@@ -13,7 +13,7 @@
  */
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { checkSelections, chosenOptions, type LineSelections } from "@/lib/modifiers";
-import { channelUnitCents, type CloverTaxRate } from "@/lib/pricing";
+import type { CloverTaxRate } from "@/lib/pricing";
 import type { CloverInventory } from "./catalog";
 import { siteGroupsFor } from "./site-groups";
 
@@ -57,7 +57,6 @@ export function priceCloverCart(
   lines: CheckoutLineInput[],
   inventory: CloverInventory,
   slotFor: (siteItemId: string) => string | undefined,
-  orderType?: string,
 ): CloverPriceResult {
   if (!lines.length) return { ok: false, code: "empty_cart", detail: "no lines" };
   const items = new Map(inventory.items.map((i) => [i.id, i]));
@@ -89,8 +88,7 @@ export function priceCloverCart(
         return { groupId: group.id, slug: c.id, name: m?.name ?? c.labelFr, price: m?.price ?? 0 };
       }),
     );
-    // Channel price (v3): pickup ×1.15, delivery ×1.20 on the unit with its options.
-    const unitPrice = channelUnitCents(item.price + options.reduce((s, o) => s + o.price, 0), orderType);
+    const unitPrice = item.price + options.reduce((s, o) => s + o.price, 0);
     priced.push({
       siteItemId: line.siteItemId,
       cloverItemId: item.id,
