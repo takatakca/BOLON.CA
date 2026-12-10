@@ -48,3 +48,43 @@
 ## Sélection d’une cuisine dans l’application
 
 Le paiement en ligne dispose uniquement du catalogue de commande NDG. Le sélecteur distingue maintenant la succursale consultée de la disponibilité de la commande. Une sélection de Saint-Léonard, y compris une sélection enregistrée auparavant, garde le numéro du restaurant et écarte les boutons de commande NDG. La fiche et le menu mobile utilisent les destinations de la cuisine sélectionnée. Le paiement devient accessible de nouveau quand le client choisit une succursale qui prend les commandes en ligne. La confirmation du marchand, des adresses et de la publication reste à obtenir auprès de Matt.
+
+
+---
+
+## Actualisation de reprise — 10 décembre 2026, 17 h 23 HNE (Toronto)
+
+### Dépôt, PR et CI
+- Dépôt confirmé : `takatakca/BOLON.CA`. La branche `main` est toujours à `48de9bd48bea1d829f9860b0de88e8c2737dac58`.
+- La PR nº 1 reste ouverte, en brouillon et non fusionnée. Branche candidate : `taktak/site-statique-sans-wordpress`, HEAD contrôlé : `249e20d6ebfe6eee8435dae7ffd2e0af40c88c36`. La PR comprend 11 commits, 438 fichiers modifiés.
+- CI de ce HEAD : exécution [48661451785](https://github.com/takatakca/BOLON.CA/actions/runs/48661451785), terminée avec succès. Les deux jobs réussissent : « Typecheck, lint, tests and server build » et « PostgreSQL schema and tenant isolation ». Vérification effectuée directement sur le SHA de la tête de PR.
+- `main` n'est pas protégée; les vérifications obligatoires ne sont pas activées. Le succès CI porte sur le candidat, pas sur le site publié ni sur les intégrations LIVE.
+- Les notes de référence trouvées sont `COMPANY-INFORMATION.md`, `docs/AUDIT-2026-12-05.md` (main), `docs/AGENT_HANDOFF.md`, `docs/ETAT-VERIFIE.md`, `docs/BLOCAGES.md`, `docs/DEPLOYMENT.md`, `docs/ANALYSE-CONCURRENT.md` et la présente relève. Aucun fichier distinct `PROJECT_STATUS`, `JOURNAL-AGENTS` ou `TASK_QUEUE` n'apparaît dans l'arborescence de la branche candidate.
+
+### Vérification publique de bolon.ca
+- La page d'accueil publique a été relue le 10 décembre. Le titre et l'introduction présentent « Café et cuisine équatorienne »; la page expose un catalogue très large (ailes/croquettes, poulet frit, pizzas, sous-marins, frites/poutines, pitas/wraps, salades, mexicain, pâtes, desserts et breuvages), organisé en 19 catégories selon la relève précédente.
+- Les emplacements affichés sont NDG, 6280 av. Somerled, Montréal QC **H4B 2V5**, et Saint-Léonard, 5839 rue Jean-Talon E, **H1S 1M4**.
+- Le téléphone principal publié est **514-458-4587**; WhatsApp pointe vers **450-999-4999**. Le maître d'entreprise indique le **450-999-4999** pour les restaurants et NDG **H3X 2B6**. Téléphone principal et code postal NDG demeurent donc des écarts publics non corrigés.
+- Le menu Clover public mentionné dans la vérification précédente identifie le marchand On2GO.ca et affiche 6284 avenue Somerled, alors que l'adresse de marque attendue est 6280. Le rattachement marchand / adresse de collecte reste à confirmer.
+- La page publique est lisible, mais le SHA de production demeure inconnu et aucun élément ne prouve que le candidat de la PR y est déployé. Les erreurs de lecture des chemins secondaires lors de cette reprise ne constituent pas une preuve de code HTTP; les 404 consignés dans le relevé précédent ne sont donc pas réaffirmés ici.
+- Le dernier contrôle documenté signalait aussi un lien Uber Eats Saint-Léonard en HTTP 410. Il n'a pas été réactivé, ni remplacé par une URL non vérifiée.
+
+### Benchmark concurrent actualisé — Che Churro, NDG
+- Le site officiel a maintenant été retrouvé et relu : [chechurro.com](https://www.chechurro.com/). Il annonce une pâtisserie familiale argentine depuis 2009, les churros, et la vente de churros surgelés en gros aux restaurants/cafétérias. Il affiche 6543 Somerled Avenue, Montréal QC H4V 1S7, 514-303-8316 et des heures de 11 h à 19 h tous les jours.
+- La fiche [Uber Eats](https://www.ubereats.com/ca/store/patisserie-che-churro/xO-4VqRpTVm94AnqUBIa5g) affiche une note de 4,8 avec 410+ évaluations; son instantané de menu montre notamment des churros fourrés à 2,50 $ et plusieurs empanadas à 5,25 $. Ce sont des prix de plateforme, pas nécessairement ceux du ramassage. Les heures du canal Uber varient de celles du site officiel.
+- Positionnement observé : Che Churro est plus spécialisé et rend son produit vedette, son histoire, son téléphone et ses heures immédiatement visibles; la vitrine Bolon présente un catalogue beaucoup plus large et deux cuisines, mais son identité publique mélange une promesse équatorienne et des catégories de repas très diverses. La visibilité d'avis de Che Churro est plus explicite.
+- Avantage concurrentiel exploitable sans inventer de faits : clarifier l'identité Bolon et les spécialités réellement prioritaires; publier seulement des photos authentiques; afficher les heures confirmées et un téléphone cohérent; rendre les avis officiels accessibles après confirmation. Ne pas copier l'offre de churros ou les arguments de fraîcheur/sur place sans confirmation de Matt.
+
+### Blocages restants — aucun déploiement autorisé
+1. **Hébergement et publication :** le dossier exige toujours l'accord de Matt pour remplacer la vitrine. Aucun accès MochaHost/cPanel ni Coolify n'a été obtenu pendant cette reprise. Le cPanel documenté est `bolonca/public_html`; l'accès nécessite une authentification. Aucun changement DNS ou fichier public n'a été fait.
+2. **Architecture :** le paquet `deploy/mochahost` est une vitrine HTML statique. La documentation Clover précise qu'un hébergement statique partagé ne peut pas exécuter les fonctions serveur, protéger les clés, recevoir le webhook Clover ou traiter les commandes. Le véritable parcours applicatif exige Coolify/Node et PostgreSQL, plus les variables LIVE. Déposer seulement le paquet statique ne permettrait donc pas d'affirmer que la commande en ligne complète est LIVE.
+3. **Décisions de marque :** confirmer téléphone principal, code postal et horaires NDG (maître 11 h–23 h, contre fiches tierces/Drive indiquant 16 h–3 h), statut Hochelaga, courriel public et canaux sociaux/avis. Aucune donnée contradictoire n'a été changée.
+4. **Commerce / Clover :** confirmer le marchand et l'adresse de ramassage; arbitrer Poutine Steak (7,56 $ maître contre 9,00 $ Clover) et cheesecake entier (60,00 $ maître contre 66,58 $ Clover); rapprocher les neuf fiches restantes (deux brochettes, sept extras/substitutions). Le catalogue public ne prouve pas que le compte LIVE de Matt possède les mêmes groupes DUO/TRIO/COMBO. Aucune fiche ni aucun prix marchand n'a été modifié.
+5. **Visuels :** le candidat utilise le logo dérivé d'un aperçu Canva, pas un original vectoriel certifié. Les deux photos éditoriales vérifiées ne certifient pas les photos individuelles du catalogue. Les visuels non vérifiés doivent rester absents ou en remplacement textuel; ne pas inventer de photos de produits.
+
+### Accès et actions
+- Le connecteur Google Drive n'est pas disponible dans cette session; les liens Drive contenus dans les anciennes notes n'ont pas été ouverts ici.
+- Aucun achat, paiement, essai, signature, commande réelle, accès aux secrets, changement de compte, suppression, DNS, déploiement, publication ou message externe n'a été effectué.
+- Le courriel `takatak@muse.ai`, sujet exact **« TERMINÉ — BOLON.CA »**, reste un brouillon à préparer seulement; il n'est pas envoyé et ne doit pas être présenté comme une confirmation de fin.
+
+**Conclusion de cette reprise :** code candidat CI vert; vitrine publique encore distincte; intégrations et déploiement non prouvés. Statut maintenu **OUVERT — NON LIVE À 100 %**. Le blocage immédiat est l'autorisation et l'accès opérateur de Matt, ainsi que les confirmations de marque et de marchand énumérées ci-dessus.
