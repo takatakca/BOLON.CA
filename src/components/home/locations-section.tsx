@@ -55,7 +55,7 @@ export function LocationsSection() {
           {google.embedUrl && (
             <div className="relative hidden border-t border-border lg:block">
               <iframe
-                title={t("Map to Café Bolon NDG", "Carte vers Café Bolon NDG")}
+                title={store.displayName}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -170,7 +170,9 @@ export function LocationsSection() {
               <p className="flex items-center justify-center border border-dashed border-border px-5 py-3.5 text-center text-[0.65rem] font-bold uppercase tracking-widest text-muted-foreground">
                 {store.lifecycleStatus === "coming_soon"
                   ? t("Opening soon", "Ouverture bientôt")
-                  : t("This location is closed", "Cet emplacement est fermé")}
+                  : store.lifecycleStatus === "open"
+                    ? t("Call to order", "Commandez par téléphone", "Pida por teléfono")
+                    : t("This location is closed", "Cet emplacement est fermé")}
               </p>
             )}
             <a
@@ -200,7 +202,7 @@ export function LocationsSection() {
                 {t("Show map", "Voir la carte")}
               </summary>
               <iframe
-                title={t("Map to Café Bolon NDG", "Carte vers Café Bolon NDG")}
+                title={store.displayName}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

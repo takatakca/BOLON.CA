@@ -2,10 +2,9 @@ import { useState } from "react";
 import { ArrowUpRight, Bike, MapPin, Phone, ShoppingBag, Sparkles, X } from "lucide-react";
 import { useNavigate } from "@tanstack/react-router";
 import { DeliveryAddressSheet } from "@/components/order/delivery-address-sheet";
-import { usePPP, useSelectedLocation } from "@/context/ppp-store";
+import { usePPP, useSelectedRestaurantLocation, useSelectedLocation } from "@/context/ppp-store";
 import { orderChannels } from "@/lib/channels";
-import { useBrand, useOrderingChannels } from "@/context/brand";
-import { brandPhone } from "@/config/brands";
+import { useOrderingChannels } from "@/context/brand";
 import { trackExternalOrder } from "@/lib/analytics";
 import { startOrder } from "@/lib/order";
 
@@ -16,9 +15,8 @@ import { startOrder } from "@/lib/order";
 export function OrderSheet() {
   const { orderSheetOpen, closeOrderSheet, mode, setMode, openLocationSheet, locationId, t, lang } =
     usePPP();
-  const brand = useBrand();
-  // Café Bolon's own store links on bolon.ca; the brand's live store pages on a franchise domain.
-  const orderingChannels = useOrderingChannels(lang);
+  const storefront = useSelectedRestaurantLocation();
+  const orderingChannels = useOrderingChannels(lang, storefront.kitchen);
   const location = useSelectedLocation();
   const navigate = useNavigate();
   const [addressOpen, setAddressOpen] = useState(false);
@@ -27,10 +25,6 @@ export function OrderSheet() {
 
   const channels = orderChannels(location, mode);
   const direct = channels.find((c) => c.id === "direct");
-  const pppPhone = channels.find((c) => c.id === "phone");
-  const phone =
-    brand.id === "bolon" ? pppPhone : { ...pppPhone, href: `tel:${brandPhone(brand).e164}` };
-
   const beginDirect = () => {
     const result = startOrder({ locationId, mode, channel: "direct" });
     if (result.status === "needs-location") {
@@ -120,26 +114,28 @@ export function OrderSheet() {
                 ? address
                   ? `${t("Delivering to", "Livraison à", "Entrega a")} · ${address}`
                   : t("Add a delivery address", "Ajouter une adresse", "Añadir una dirección")
-                : (location?.name ??
+                : (storefront.displayName ??
                   t("Choose a location", "Choisir un emplacement", "Elegir un local"))}
             </span>
           </button>
 
-          <button
-            onClick={beginDirect}
-            className="mt-4 flex w-full items-center justify-between bg-primary px-5 py-4 text-left focus-ppp"
-            style={{ boxShadow: "var(--shadow-glow)" }}
-          >
-            <span>
-              <span className="block font-display text-2xl uppercase leading-none text-primary-foreground">
-                {t("Order direct with Café Bolon", "Commander direct avec Café Bolon")}
+          {location && (
+            <button
+              onClick={beginDirect}
+              className="mt-4 flex w-full items-center justify-between bg-primary px-5 py-4 text-left focus-ppp"
+              style={{ boxShadow: "var(--shadow-glow)" }}
+            >
+              <span>
+                <span className="block font-display text-2xl uppercase leading-none text-primary-foreground">
+                  {t("Order direct with Café Bolon", "Commander direct avec Café Bolon")}
+                </span>
+                <span className="mt-1 block text-xs uppercase tracking-widest text-primary-foreground/80">
+                  {t("Best price · earn points", "Meilleur prix · gagnez des points")}
+                </span>
               </span>
-              <span className="mt-1 block text-xs uppercase tracking-widest text-primary-foreground/80">
-                {t("Best price · earn points", "Meilleur prix · gagnez des points")}
-              </span>
-            </span>
-            <Sparkles className="h-5 w-5 shrink-0 text-primary-foreground" />
-          </button>
+              <Sparkles className="h-5 w-5 shrink-0 text-primary-foreground" />
+            </button>
+          )}
           {direct?.href === null && (
             <p className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">
               {t(
@@ -149,9 +145,9 @@ export function OrderSheet() {
             </p>
           )}
 
-          {phone?.href && (
+          {storefront.phone && (
             <a
-              href={phone.href}
+              href={`tel:${storefront.phone.e164}`}
               className="mt-3 flex items-center gap-3 border border-border px-5 py-3.5 focus-ppp hover:border-primary"
             >
               <Phone className="h-4 w-4 text-primary" />
@@ -161,9 +157,11 @@ export function OrderSheet() {
             </a>
           )}
 
-          <p className="mt-6 text-[0.65rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
-            {t("Or order with a delivery app", "Ou commandez avec une app de livraison")}
-          </p>
+          {orderingChannels.length > 0 && (
+            <p className="mt-6 text-[0.65rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
+              {t("Or order with a delivery app", "Ou commandez avec une app de livraison")}
+            </p>
+          )}
           <ul className="mt-2 grid gap-2 sm:grid-cols-3">
             {orderingChannels.map((c) => (
               <li key={c.id}>

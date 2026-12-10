@@ -10,6 +10,13 @@
  *   Never invent a phone, hour, price or storefront link.
  */
 
+import {
+  getBrand,
+  DEFAULT_BRAND_ID,
+  liveLinks,
+  orderLinkUrl,
+  type KitchenId,
+} from "@/config/brands";
 import { pppBusiness } from "@/config/business";
 import { externalPresence } from "@/config/external-presence";
 
@@ -51,6 +58,7 @@ export interface LocationSupport {
 }
 
 export interface RestaurantLocation {
+  kitchen: KitchenId;
   id: string;
   slug: string;
   displayName: string;
@@ -115,6 +123,10 @@ const WEEKHOURS: NonNullable<RestaurantLocation["openingHours"]> = {
 
 const emptySocial: LocationSocial = { facebook: null, instagram: null, tiktok: null, x: null };
 
+const ndgUber = liveLinks(getBrand(DEFAULT_BRAND_ID), "ndg").find(
+  (link) => link.platform === "ubereats",
+);
+
 export const NDG_LOCATION_ID = "loc-ndg-somerled";
 
 /**
@@ -124,6 +136,7 @@ export const NDG_LOCATION_ID = "loc-ndg-somerled";
 export const restaurantLocations: RestaurantLocation[] = [
   {
     id: NDG_LOCATION_ID,
+    kitchen: "ndg",
     slug: "ndg",
     displayName: "Café Bolon — Notre-Dame-de-Grâce",
     neighborhood: "Notre-Dame-de-Grâce",
@@ -153,7 +166,7 @@ export const restaurantLocations: RestaurantLocation[] = [
     },
     ordering: {
       direct: true,
-      uberEats: externalPresence.ordering.uberEats,
+      uberEats: ndgUber ? orderLinkUrl(ndgUber, "fr") : null,
       doorDash: externalPresence.ordering.doorDash,
       skip: externalPresence.ordering.skip,
       tooGoodToGo: null,
@@ -184,6 +197,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   },
   {
     id: "loc-saint-leonard",
+    kitchen: "st-leonard",
     slug: "saint-leonard",
     displayName: "Café Bolon — Saint-Léonard",
     neighborhood: "Saint-Léonard",
@@ -205,7 +219,7 @@ export const restaurantLocations: RestaurantLocation[] = [
       lastSyncedAt: null,
     },
     social: emptySocial,
-    ordering: { ...emptyOrdering, direct: true },
+    ordering: emptyOrdering,
     discovery: { birdeye: null, restoEnLigne: null },
     legacy: {},
     support: {
@@ -247,6 +261,11 @@ export function locationById(id: string) {
 /** Only OPEN stores with direct ordering enabled can start an in-app order. */
 export function canOrder(loc: RestaurantLocation) {
   return loc.lifecycleStatus === "open" && loc.ordering.direct;
+}
+
+export function orderLocationFor(storefrontId: string): string | null {
+  const store = locationById(storefrontId);
+  return store && canOrder(store) ? store.id : null;
 }
 
 export function locationSocial(loc: RestaurantLocation) {

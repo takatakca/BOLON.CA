@@ -245,6 +245,7 @@ function CheckoutPage() {
    * delivery fee and the delivery area are decided again on the server.
    */
   const finishOrder = async () => {
+    if (!location) return;
     const first = problems[0];
     if (first) {
       setShowMissing(true);
@@ -403,7 +404,15 @@ function CheckoutPage() {
           {t("Checkout", "Paiement", "Pago")}
         </h1>
 
-        {cart.length === 0 ? (
+        {!location ? (
+          <button onClick={openLocationSheet} className="mt-6 border border-border px-5 py-3">
+            {t(
+              "Choose a location with online ordering",
+              "Choisir une succursale qui accepte les commandes en ligne",
+              "Elegir una sucursal con pedidos en línea",
+            )}
+          </button>
+        ) : cart.length === 0 ? (
           <div className="mt-6 border border-dashed border-border p-10 text-center">
             <ShoppingBag className="mx-auto h-8 w-8 text-muted-foreground" />
             <p className="mt-3 font-display text-2xl uppercase leading-none">
@@ -751,7 +760,7 @@ function CheckoutPage() {
         )}
       </main>
 
-      {cart.length > 0 && (
+      {location && cart.length > 0 && (
         <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 px-4 py-3 backdrop-blur lg:hidden">
           {statusMessage && (
             <p role="status" className="mb-2 text-center text-xs">

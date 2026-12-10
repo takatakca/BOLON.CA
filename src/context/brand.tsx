@@ -10,6 +10,7 @@ import {
   type BrandId,
   type BrandRail,
   type Kitchen,
+  type KitchenId,
   type OrderLink,
 } from "@/config/brands";
 import { itemForClover } from "@/lib/brand/facts";
@@ -64,33 +65,16 @@ export function brandKitchens(brand: Brand, lang: "en" | "fr" | "es"): BrandKitc
 
 const PLATFORM_TO_CHANNEL = { ubereats: "uber_eats", doordash: "doordash", skip: "skip" } as const;
 
-/**
- * Delivery-app buttons for the order sheet and the mobile menu: Café Bolon's own channels on Café Bolon, the brand's live
- * store pages elsewhere (first kitchen that has one per app).
- */
-export function useOrderingChannels(lang: "en" | "fr" | "es"): OrderingChannelConfig[] {
+/** Marketplace buttons are scoped to the kitchen the guest selected. */
+export function useOrderingChannels(
+  lang: "en" | "fr" | "es",
+  kitchen: KitchenId,
+): OrderingChannelConfig[] {
   const brand = useBrand();
-  return useMemo(() => {
-    const seen = new Set<string>();
-    const out: OrderingChannelConfig[] = [];
-    for (const { kitchen } of brand.kitchens) {
-      for (const link of liveLinks(brand, kitchen)) {
-        const id = PLATFORM_TO_CHANNEL[link.platform];
-        if (seen.has(id)) continue;
-        seen.add(id);
-        const base = orderingChannels.find((c) => c.id === id);
-        out.push({
-          id,
-          name: PLATFORM_NAMES[link.platform],
-          orderingUrl: orderLinkUrl(link, lang),
-          supportUrl: base?.supportUrl ?? "",
-          trackingUrl: base?.trackingUrl ?? "",
-          logo: base?.logo ?? null,
-          labelEn: `Order on ${PLATFORM_NAMES[link.platform]}`,
-          labelFr: `Commander sur ${PLATFORM_NAMES[link.platform]}`,
-        });
-      }
-    }
-    return out;
-  }, [brand, lang]);
+  return liveLinks(brand, kitchen).flatMap((link) => {
+    const base = orderingChannels.find(
+      (channel) => channel.id === PLATFORM_TO_CHANNEL[link.platform],
+    );
+    return base ? [{ ...base, orderingUrl: orderLinkUrl(link, lang) }] : [];
+  });
 }

@@ -48,9 +48,9 @@ export function PPPHeader() {
   const brand = useBrand();
   const isPPP = brand.id === "bolon";
   const { lang } = usePPP();
-  const orderingChannels = useOrderingChannels(lang);
+  const orderingChannels = useOrderingChannels(lang, location.kitchen);
   const kitchenLabel = isPPP
-    ? "NDG"
+    ? KITCHENS[location.kitchen].labelFr
     : brand.kitchens.map((k) => KITCHENS[k.kitchen].labelFr).join(" · ");
 
   useEffect(() => {

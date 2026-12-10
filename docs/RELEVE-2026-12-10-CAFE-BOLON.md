@@ -44,3 +44,7 @@
 - Clover : https://6280.cloveronline.com/
 - Uber NDG : https://www.ubereats.com/ca/store/bolon-cafe-ndg/jZEaAyR8U6KS2lk4CPM1kg
 - Concurrent : https://www.restomontreal.ca/resto/che-churro-montreal/5893/fr/
+
+## Sélection d’une cuisine dans l’application
+
+Le paiement en ligne dispose uniquement du catalogue de commande NDG. Le sélecteur distingue maintenant la succursale consultée de la disponibilité de la commande. Une sélection de Saint-Léonard, y compris une sélection enregistrée auparavant, garde le numéro du restaurant et écarte les boutons de commande NDG. La fiche et le menu mobile utilisent les destinations de la cuisine sélectionnée. Le paiement devient accessible de nouveau quand le client choisit une succursale qui prend les commandes en ligne. La confirmation du marchand, des adresses et de la publication reste à obtenir auprès de Matt.

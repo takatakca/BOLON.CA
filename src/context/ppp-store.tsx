@@ -8,7 +8,12 @@ import {
   type ReactNode,
 } from "react";
 import { locations, type Lang, type OrderMode } from "@/data/menu";
-import { NDG_LOCATION_ID, locationById, restaurantLocations } from "@/config/locations";
+import {
+  NDG_LOCATION_ID,
+  locationById,
+  orderLocationFor,
+  restaurantLocations,
+} from "@/config/locations";
 import { track } from "@/lib/analytics";
 import {
   canAddCartLine,
@@ -149,25 +154,16 @@ export function PPPProvider({ children }: { children: ReactNode }) {
         if (stored.preferredLanguage && !isLang(stored.preferredLanguage)) {
           delete stored.preferredLanguage;
         }
-        // Drop stale location ids from earlier location records.
-        if (stored.locationId && !locations.some((l) => l.id === stored.locationId)) {
-          stored.locationId = defaults.locationId;
-        }
-        if (
-          stored.selectedLocationId &&
-          !restaurantLocations.some((l) => l.id === stored.selectedLocationId)
-        ) {
-          stored.selectedLocationId = defaults.selectedLocationId;
-        }
+        const storefront =
+          locationById(stored.selectedLocationId ?? stored.locationId ?? "") ??
+          restaurantLocations[0]!;
+        stored.selectedLocationId = storefront.id;
+        stored.locationId = orderLocationFor(storefront.id);
         // Always reconcile historical localStorage against today's Clover-backed catalog.
         // Tell the guest when obsolete items/options/prices changed instead of hiding it.
         if (stored.cart !== undefined) {
           const savedCart = stored.cart;
-          const recovery = reconcileSavedCart(
-            savedCart,
-            menuRepository.getItem,
-            stored.locationId ?? defaults.locationId,
-          );
+          const recovery = reconcileSavedCart(savedCart, menuRepository.getItem, stored.locationId);
           stored.cart = recovery.lines;
           const removed = recovery.removed + (Array.isArray(savedCart) ? 0 : 1);
           if (removed || recovery.updated) {
@@ -204,11 +200,15 @@ export function PPPProvider({ children }: { children: ReactNode }) {
       tr: (key) => translate(state.lang, key),
       setLocationId: (locationId) => {
         track("location_selected", { locationId });
-        persist({ ...state, locationId });
+        persist({
+          ...state,
+          locationId: locationId ? orderLocationFor(locationId) : null,
+          selectedLocationId: locationId ?? state.selectedLocationId,
+        });
       },
       setSelectedLocationId: (selectedLocationId) => {
         track("location_selected", { locationId: selectedLocationId });
-        persist({ ...state, selectedLocationId });
+        persist({ ...state, selectedLocationId, locationId: orderLocationFor(selectedLocationId) });
       },
       setMode: (mode) => {
         track("order_mode_selected", { mode });
