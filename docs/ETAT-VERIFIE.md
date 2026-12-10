@@ -1,17 +1,18 @@
-# État vérifié — Café Bolon (bolon.ca) — 2026-12-09
+# État vérifié — Café Bolon (bolon.ca) — 2026-12-10
 
 Chaque ligne dit ce qui a été **vérifié** (commande lancée) et ce qui ne l'a pas été.
 
 ## Méthode
 Le code de `takatakca/pppmtl` (TanStack Start, React, Vite, Clover, PostgreSQL) a été copié tel quel dans ce dépôt, puis seuls la marque, le nom, les textes, le menu et les données ont été changés. L'ancien site statique a été retiré (il reste dans l'historique).
 
-## Vérifié (2026-12-09)
+## Vérifié (2026-12-10)
 - `npx vite build` : réussi.
 - `npx tsc --noEmit` : 0 erreur (installation `bun install --frozen-lockfile`).
 - `npx vitest run` : 286 réussis, 14 ignorés, 0 échec. `npx eslint src --quiet` : 0 erreur.
 - Marque par défaut : `bolon` ; le registre `BRANDS` ne contient que Café Bolon (les 17 autres marques, PPP et O'Crêpe compris, sont retirées). Un test refuse toute trace de 6284, Po Poulet, O'Crêpe, Hochelaga, pppmtl.
 - Adresses : NDG 6280 av. Somerled (H3X 2B6), Saint-Léonard 5839 rue Jean-Talon E (H1S 1M4). Téléphone 450-999-4999. Heures 11 h–23 h aux deux cuisines (test).
 - Prix : le menu Clover du dépôt (176 articles) est comparé au Catalogue maître v3 par `src/data/__tests__/menu-v3.test.ts` : tous les articles communs sont au prix « succursale » v3, sauf Poutine Steak (voir blocage 12).
+- DUO +2,50 $ / TRIO +5 $ / COMBO +7 $ : déjà dans les données Clover du dépôt, plats principaux seulement ; test ajouté (6 vérifications).
 - Prix du site : le site facture le prix affiché = prix Clover. Les ×1,20 / ×1,15 sont des prix de plateformes seulement (`COMPANY-INFORMATION.md` ligne 78) ; `src/lib/pricing.ts` n'en garde que les constantes. Matt peut inverser cette décision.
 - Convertisseur de menu : `node scripts/convert-menu-v3.mjs <catalogue-v3.md>` produit `src/data/menu-v3.generated.json` (198 fiches, 6 où plateforme ≠ succursale ×1,20, listées par le script).
 - « breuvage » remplace « boisson » dans les textes affichés (les identifiants d'articles gardent « boisson » pour ne pas casser les liens).
