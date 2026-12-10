@@ -22,7 +22,8 @@ Le code de `takatakca/pppmtl` (TanStack Start, React, Vite, Clover, PostgreSQL) 
 ## Non vérifié / non fait
 - Aucune page en ligne ouverte, aucun déploiement, aucun appel à Clover, au paiement ni aux courriels en direct (règle : LIVE seulement, accès non confirmé).
 - Les photos d'origine PPP dans `src/assets` sont remplacées par un visuel « PHOTO À VENIR » ; le logo est un monogramme provisoire « CB » (icône, favicon) en attendant le logo officiel. `assetlinks.json` (appli Android PPP) retiré. Les photos du menu Clover n'ont pas été examinées une à une.
-- Les pages n'ont pas été ouvertes sur un serveur en marche (le build Nitro ne démarre pas ici) : seuls build, tsc, eslint et tests sont vérifiés.
+- Pages ouvertes le 2026-12-10 avec `npx vite dev` (le build Nitro ne démarre pas seul ici) : `/`, `/menu`, `/offers`, `/rewards`, `/order`, `/contact`, `/about`, `/locations`, `/checkout` répondent 200 ; aucune trace de pppmtl, pizzeria, 514-, 6284 ni « boisson » dans le HTML. Captures vues : accueil, contact (6280 Somerled H3X 2B6, (450) 999-4999, logo texte « CAFÉ BOLON »), offres (aucun rabais publié, page vide honnête).
+- Constats visuels à décider par Matt : le titre et la description du site disent « Pizza, Chicken & Poutine / rotisserie chicken, shawarma » et l'accueil dit « Poulet · pizza · poutine » (ça suit le menu Clover du dépôt), alors que `brands.ts` décrit une cuisine latino-américaine ; les photos du menu Clover (poulet frit Pepsi, sous-marin) viennent de la copie et n'ont pas été confirmées comme celles de Café Bolon.
 - Analyse concurrent : `docs/ANALYSE-CONCURRENT.md` (Che Churro NDG, à partir d'extraits de tiers seulement ; son site n'a pas été lu).
 
 Signé : Taktak
