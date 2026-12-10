@@ -47,29 +47,6 @@ const BOX: Record<MenuImageVariant, string> = {
   standard: "h-[7.5rem] w-full sm:h-40",
 };
 
-/** Branded fallback — never a broken icon, never an empty grey box. */
-function PPPFallback({ loading }: { loading: boolean }) {
-  return (
-    <span
-      aria-hidden
-      className="absolute inset-0 flex flex-col items-center justify-center gap-1 bg-[oklch(0.16_0_0)] after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:bg-primary"
-    >
-      <span
-        className={`font-display text-[0.7rem] uppercase tracking-[0.35em] text-primary-foreground/70 ${
-          loading ? "animate-pulse" : ""
-        }`}
-      >
-        Café Bolon
-      </span>
-      {!loading && (
-        <span className="font-display text-[0.5rem] uppercase tracking-[0.3em] text-muted-foreground">
-          NDG
-        </span>
-      )}
-    </span>
-  );
-}
-
 export function MenuItemImage({
   src,
   alt,
@@ -98,28 +75,24 @@ export function MenuItemImage({
   const markStatus = (next: MenuImageLoadStatus) => {
     setLoadState((previous) => markImageStatus(previous, src, next));
   };
+  if (!src || status === "broken") return null;
   const box = BOX[variant ?? size];
 
   return (
     <div className={`relative shrink-0 overflow-hidden bg-[oklch(0.16_0_0)] ${box} ${className}`}>
-      {src && status !== "broken" && (
-        <img
-          ref={(el) => {
-            if (el?.complete && el.naturalWidth > 0) markStatus("loaded");
-          }}
-          src={src}
-          alt={alt}
-          loading={priority ? "eager" : "lazy"}
-          fetchPriority={priority ? "high" : "auto"}
-          decoding="async"
-          onLoad={() => markStatus("loaded")}
-          onError={() => markStatus("broken")}
-          className={`h-full w-full transition-opacity duration-300 ${
-            fit === "contain" ? "object-contain p-1.5" : "object-cover"
-          } ${status === "loaded" ? "opacity-100" : "opacity-0"}`}
-        />
-      )}
-      {status !== "loaded" && <PPPFallback loading={status === "loading"} />}
+      <img
+        ref={(el) => {
+          if (el?.complete && el.naturalWidth > 0) markStatus("loaded");
+        }}
+        src={src}
+        alt={alt}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
+        decoding="async"
+        onLoad={() => markStatus("loaded")}
+        onError={() => markStatus("broken")}
+        className={`h-full w-full ${fit === "contain" ? "object-contain p-1.5" : "object-cover"}`}
+      />
     </div>
   );
 }

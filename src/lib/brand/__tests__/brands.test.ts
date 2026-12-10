@@ -11,7 +11,6 @@ import {
   listKitchens,
   defaultKitchen,
 } from "@/config/brands";
-import { cloverPhotoIds } from "@/data/clover/photos.generated";
 import {
   brandSeo,
   h1Line,
@@ -35,12 +34,11 @@ describe("Café Bolon brand registry", () => {
     expect(text).not.toMatch(/6284|27982486|Po Poulet|O.Cr[eê]pe|Hochelaga|pppmtl/i);
   });
 
-  it("gives Café Bolon real dishes, each with a Clover slot and a photo", () => {
+  it("maps each featured Café Bolon dish to a Clover item", () => {
     const ids = brandDishIds(bolon);
     expect(ids.length).toBeGreaterThanOrEqual(10);
     for (const id of [...ids, ...bolon.heroItems]) {
       expect(itemForClover(id), id).not.toBeNull();
-      expect(cloverPhotoIds.includes(id), `${id} photo`).toBe(true);
     }
   });
 

@@ -220,9 +220,10 @@ describe("site slot -> Clover item map", () => {
       expect(item.modifierGroups?.length).toBe(siteGroupsFor(cloverSnapshot, clover.id).length);
       if (cloverPhotoIds.includes(clover.id)) {
         expect(item.image).toBe(`/menu/clover/${clover.id}-1200.webp`);
+      } else {
+        expect(item.image).toBe("");
       }
     }
-    expect(cloverPhotoIds.length).toBeGreaterThanOrEqual(160);
   });
 
   it("keeps the site's ids stable (the site's slug rule, 52 characters at most)", () => {

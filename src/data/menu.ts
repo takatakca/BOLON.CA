@@ -1,13 +1,3 @@
-import foodPizza from "@/assets/food-pizza.jpg";
-import foodChicken from "@/assets/food-chicken.jpg";
-import foodPoutine from "@/assets/food-poutine.jpg";
-import foodPita from "@/assets/food-pita.jpg";
-import foodBurger from "@/assets/food-burger.jpg";
-import foodDessert from "@/assets/food-dessert.jpg";
-import comboPita from "@/assets/combo-pita.jpg";
-import comboBurger from "@/assets/combo-burger.jpg";
-import menuRotisserie from "@/assets/menu-rotisserie.jpg";
-
 import { pppBusiness } from "@/config/business";
 import { externalPresence } from "@/config/external-presence";
 import { generatedCategories, generatedItems } from "@/data/catalog.generated";
@@ -145,9 +135,9 @@ export const menuItems: MenuItem[] = generatedItems.map((generated) => {
 });
 
 /** Offer cards show the real Clover price and photo of the item they promote. */
-function fromItem(itemId: string, fallbackImage: string) {
+function fromItem(itemId: string) {
   const item = menuItems.find((i) => i.id === itemId);
-  return { price: item?.price ?? null, image: item?.image ?? fallbackImage };
+  return { price: item?.price ?? null, image: item?.image ?? "" };
 }
 
 export const offers: Offer[] = [
@@ -157,7 +147,7 @@ export const offers: Offer[] = [
     titleFr: "3 MCX poulet + frites + salade de chou + Pepsi",
     descriptionEn: "The 3-piece fried chicken combo: fries, sauce, coleslaw and a Pepsi.",
     descriptionFr: "Le combo poulet frit 3 morceaux : frites, sauce, salade de chou et Pepsi.",
-    ...fromItem("3-mcx-frites-sauce-salade-de-chou-pepsi", foodChicken),
+    ...fromItem("3-mcx-frites-sauce-salade-de-chou-pepsi"),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],
@@ -170,7 +160,7 @@ export const offers: Offer[] = [
     titleFr: "4 MCX poulet + frites + salade de chou + Pepsi",
     descriptionEn: "The 4-piece fried chicken combo: fries, sauce, coleslaw and a Pepsi.",
     descriptionFr: "Le combo poulet frit 4 morceaux : frites, sauce, salade de chou et Pepsi.",
-    ...fromItem("4-mcx-frites-sauce-salade-de-chou-pepsi", foodChicken),
+    ...fromItem("4-mcx-frites-sauce-salade-de-chou-pepsi"),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],
@@ -183,7 +173,7 @@ export const offers: Offer[] = [
     titleFr: "Poutine classique",
     descriptionEn: "Fries, cheese curds and gravy — mini to large.",
     descriptionFr: "Frites, fromage en grains et sauce — mini à grande.",
-    ...fromItem("poutine-classique", foodPoutine),
+    ...fromItem("poutine-classique"),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],

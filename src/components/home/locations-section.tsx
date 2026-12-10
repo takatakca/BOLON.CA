@@ -9,7 +9,6 @@ import {
   Tv,
   Wifi,
 } from "lucide-react";
-import storefront from "@/assets/storefront-night.jpg";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { pppBusiness } from "@/config/business";
 import { externalPresence } from "@/config/external-presence";
@@ -46,16 +45,7 @@ export function LocationsSection() {
       <div className="mx-auto grid max-w-[110rem] gap-0 lg:grid-cols-[1.1fr_0.9fr]">
         {/* Store visual + map */}
         <Reveal className="relative">
-          <div className="relative h-56 overflow-hidden lg:h-[22rem]">
-            <img
-              src={storefront}
-              alt={t(
-                "Café Bolon on Avenue Somerled in Notre-Dame-de-Grâce at night",
-                "Café Bolon sur l'avenue Somerled à Notre-Dame-de-Grâce, le soir",
-              )}
-              loading="lazy"
-              className="ken-burns h-full w-full object-cover"
-            />
+          <div className="relative h-28 overflow-hidden lg:h-40">
             <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/25 to-transparent" />
             <p className="absolute bottom-3 left-4 font-display text-4xl uppercase leading-[0.85] lg:text-6xl">
               {t("Your Café Bolon", "Votre Café Bolon")}

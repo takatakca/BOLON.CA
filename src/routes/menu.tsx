@@ -20,16 +20,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/menu")({
   head: () => ({
     meta: [
-      { title: "Full Menu — Café Bolon NDG | Chicken, Pizza, Poutine" },
+      { title: "Menu | Café Bolon à Montréal" },
       {
         name: "description",
         content:
-          "Browse every Café Bolon NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
+          "Consultez les catégories, les plats et les prix du menu de Café Bolon à Montréal.",
       },
-      { property: "og:title", content: "Full Menu — Café Bolon NDG" },
+      { property: "og:title", content: "Menu | Café Bolon à Montréal" },
       {
         property: "og:description",
-        content: "One grid per category. Every product, every option, ready to order.",
+        content: "Empanadas, nachos, quesadillas et autres plats du menu de Café Bolon.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -8,16 +8,6 @@
  * component. There is no network call here.
  */
 
-import foodPizza from "@/assets/food-pizza.jpg";
-import foodChicken from "@/assets/food-chicken.jpg";
-import foodPoutine from "@/assets/food-poutine.jpg";
-import foodPita from "@/assets/food-pita.jpg";
-import foodBurger from "@/assets/food-burger.jpg";
-import foodDessert from "@/assets/food-dessert.jpg";
-import comboBurger from "@/assets/combo-burger.jpg";
-import menuRotisserie from "@/assets/menu-rotisserie.jpg";
-import { NDG_LOCATION_ID } from "@/config/locations";
-
 /** Where a post's content actually came from. */
 export type SocialSource = "curated" | "instagram" | "facebook" | "tiktok";
 
@@ -49,92 +39,26 @@ export interface SocialPost {
  */
 const curatedPosts: SocialPost[] = [
   {
-    id: "post-pizza-friday",
+    id: "cafe-glace",
     source: "curated",
     provenance: "ppp",
-    image: foodPizza,
-    captionEn: "Fresh out of the oven — pizza night starts here.",
-    captionFr: "Fraîche sortie du four — la soirée pizza commence ici.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-07-18",
-  },
-  {
-    id: "post-fried-chicken",
-    source: "curated",
-    provenance: "ppp",
-    image: foodChicken,
-    captionEn: "Pressure-fried, always crispy, always by the piece.",
-    captionFr: "Frit sous pression, toujours croustillant, toujours au morceau.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-07-10",
-  },
-  {
-    id: "post-poutine",
-    source: "curated",
-    provenance: "ppp",
-    image: foodPoutine,
-    captionEn: "Poutine weather, every day of the year.",
-    captionFr: "Un temps à poutine, à longueur d'année.",
+    image: "/brand/cafe-glace.webp",
+    captionEn: "Iced coffee",
+    captionFr: "Café glacé",
     href: null,
     locationId: null,
-    publishedAt: "2026-06-30",
+    publishedAt: "2026-12-10",
   },
   {
-    id: "post-pita",
+    id: "macarons-cafe",
     source: "curated",
     provenance: "ppp",
-    image: foodPita,
-    captionEn: "Wrapped tight, packed with flavour.",
-    captionFr: "Bien enroulé, plein de saveur.",
+    image: "/brand/macarons-cafe.webp",
+    captionEn: "Coffee macarons",
+    captionFr: "Macarons au café",
     href: null,
     locationId: null,
-    publishedAt: "2026-06-22",
-  },
-  {
-    id: "post-burger",
-    source: "curated",
-    provenance: "ppp",
-    image: foodBurger,
-    captionEn: "The trio lineup — burger, fries, drink, done right.",
-    captionFr: "La gamme de trios — burger, frites, breuvage, comme il faut.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-06-08",
-  },
-  {
-    id: "post-dessert",
-    source: "curated",
-    provenance: "ppp",
-    image: foodDessert,
-    captionEn: "Save room. Always save room.",
-    captionFr: "Gardez de la place. Toujours garder de la place.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-05-27",
-  },
-  {
-    id: "post-family-combo",
-    source: "curated",
-    provenance: "ppp",
-    image: comboBurger,
-    captionEn: "Family combos built for the whole table.",
-    captionFr: "Des combos familiaux pensés pour toute la table.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-05-14",
-  },
-  {
-    id: "post-rotisserie",
-    source: "curated",
-    provenance: "ppp",
-    image: menuRotisserie,
-    captionEn: "Slow-turned rotisserie, ready when you are.",
-    captionFr: "Poulet rôti à la broche, prêt quand vous l'êtes.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-05-02",
+    publishedAt: "2026-12-10",
   },
 ];
 

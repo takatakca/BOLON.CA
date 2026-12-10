@@ -1,14 +1,5 @@
 // AUTO-GENERATED from the published PPP NDG ordering menu (facts only; wording is original PPP copy).
 // Regenerating: see /tmp/ppp/gen2.py. Do not hand-edit prices or item names here.
-import foodPizza from "@/assets/food-pizza.jpg";
-import foodChicken from "@/assets/food-chicken.jpg";
-import foodPoutine from "@/assets/food-poutine.jpg";
-import foodPita from "@/assets/food-pita.jpg";
-import foodBurger from "@/assets/food-burger.jpg";
-import foodDessert from "@/assets/food-dessert.jpg";
-import comboPita from "@/assets/combo-pita.jpg";
-import comboBurger from "@/assets/combo-burger.jpg";
-import menuRotisserie from "@/assets/menu-rotisserie.jpg";
 import type { GeneratedCategory, GeneratedItem } from "@/data/catalog-types";
 
 export const generatedCategories: GeneratedCategory[] = [
@@ -21,7 +12,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Poulet frit au morceau avec frites, salade de chou et breuvage.",
     aliasesEn: ["fried chicken", "chicken"],
     aliasesFr: ["poulet frit", "poulet"],
-    image: foodChicken,
+    image: "",
     sortOrder: 1,
   },
   {
@@ -33,7 +24,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Ailes ou croquettes format party, avec frites, sauce et Pepsi.",
     aliasesEn: ["wings", "nuggets", "chicken bites"],
     aliasesFr: ["ailes", "croquettes"],
-    image: foodChicken,
+    image: "",
     sortOrder: 2,
   },
   {
@@ -47,7 +38,7 @@ export const generatedCategories: GeneratedCategory[] = [
       "Dix-huit trios numérotés : burgers, hot-dogs, pitas, pâtes et pizza, breuvage inclus.",
     aliasesEn: ["trio", "combo", "meal deal"],
     aliasesFr: ["trio", "combo", "repas"],
-    image: comboBurger,
+    image: "",
     sortOrder: 3,
   },
   {
@@ -60,7 +51,7 @@ export const generatedCategories: GeneratedCategory[] = [
       "Pour toute la table : quatre assiettes, quatre pitas ou un trio tacos avec breuvages.",
     aliasesEn: ["family", "sharing", "group"],
     aliasesFr: ["famille", "partage", "groupe"],
-    image: comboPita,
+    image: "",
     sortOrder: 4,
   },
   {
@@ -72,7 +63,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Pizza montée à la main en 8, 10, 12 et 14 po, mozzarella sur tout.",
     aliasesEn: ["pizza", "pie"],
     aliasesFr: ["pizza"],
-    image: foodPizza,
+    image: "",
     sortOrder: 5,
   },
   {
@@ -84,7 +75,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Deux pizzas, un prix, du bambino au large.",
     aliasesEn: ["two pizzas", "double"],
     aliasesFr: ["deux pizzas", "double"],
-    image: foodPizza,
+    image: "",
     sortOrder: 6,
   },
   {
@@ -97,7 +88,7 @@ export const generatedCategories: GeneratedCategory[] = [
       "Pizza jumelée aux ailes, poutine, sous-marins ou gâteau : la meilleure valeur du menu.",
     aliasesEn: ["pizza deal", "combo pizza", "promo"],
     aliasesFr: ["promo pizza", "combo pizza"],
-    image: foodPizza,
+    image: "",
     sortOrder: 7,
   },
   {
@@ -109,7 +100,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Sous-marins garnis, garnitures et sauces au choix.",
     aliasesEn: ["sub", "submarine", "sandwich"],
     aliasesFr: ["sous-marin", "sandwich"],
-    image: foodBurger,
+    image: "",
     sortOrder: 8,
   },
   {
@@ -121,7 +112,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Frites fraîches et treize poutines, du mini au grand format.",
     aliasesEn: ["poutine", "fries", "cheese curds"],
     aliasesFr: ["poutine", "frites", "fromage"],
-    image: foodPoutine,
+    image: "",
     sortOrder: 9,
   },
   {
@@ -133,7 +124,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Burgers, hot-dogs, rondelles d'oignon et classiques du comptoir.",
     aliasesEn: ["burger", "hot dog", "snack"],
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
-    image: foodBurger,
+    image: "",
     sortOrder: 10,
   },
   {
@@ -145,7 +136,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Shish taouk, shawarma et gyros en pita, en wrap ou en assiette complète.",
     aliasesEn: ["pita", "wrap", "shawarma", "shish taouk", "gyros", "plate"],
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
-    image: foodPita,
+    image: "",
     sortOrder: 11,
   },
   {
@@ -157,7 +148,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Salades maison, grecque, César et protéinées préparées à la commande.",
     aliasesEn: ["salad", "greens", "healthy"],
     aliasesFr: ["salade", "sante"],
-    image: foodPita,
+    image: "",
     sortOrder: 12,
   },
   {
@@ -169,7 +160,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Tacos, burritos, quesadillas et nachos, côté mexicain de la cuisine.",
     aliasesEn: ["tacos", "burrito", "quesadilla", "nachos", "mexican"],
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
-    image: foodBurger,
+    image: "",
     sortOrder: 13,
   },
   {
@@ -181,7 +172,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Pâtes gratinées avec notre sauce à la viande maison.",
     aliasesEn: ["pasta", "spaghetti", "lasagna"],
     aliasesFr: ["pates", "spaghetti", "lasagne"],
-    image: menuRotisserie,
+    image: "",
     sortOrder: 14,
   },
   {
@@ -193,7 +184,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Gâteaux à la pointe ou entiers, plus les pâtisseries du comptoir.",
     aliasesEn: ["dessert", "cake", "sweet"],
     aliasesFr: ["dessert", "gateau", "sucre"],
-    image: foodDessert,
+    image: "",
     sortOrder: 15,
   },
   {
@@ -205,7 +196,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Canettes, bouteilles et jus pour compléter la commande.",
     aliasesEn: ["drink", "soda", "pepsi", "juice", "water"],
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
-    image: foodDessert,
+    image: "",
     sortOrder: 16,
   },
   {
@@ -217,7 +208,7 @@ export const generatedCategories: GeneratedCategory[] = [
     descriptionFr: "Sauces et suppléments, prix confirmé au comptoir.",
     aliasesEn: ["extra", "sauce", "side", "add-on"],
     aliasesFr: ["extra", "sauce", "supplement"],
-    image: foodPoutine,
+    image: "",
     sortOrder: 17,
   },
 ];
@@ -236,7 +227,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poulet frit", "poulet"],
     price: 14.39,
     compareAtPrice: 17.99,
-    image: foodChicken,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -252,7 +243,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poulet frit", "poulet"],
     price: 17.27,
     compareAtPrice: 21.59,
-    image: foodChicken,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -266,7 +257,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -282,7 +273,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["ailes", "croquettes"],
     price: 20.39,
     compareAtPrice: null,
-    image: foodChicken,
+    image: "",
     modifierGroups: [
       {
         id: "wings-or-nuggets",
@@ -309,7 +300,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 20.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -323,7 +314,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -338,7 +329,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 8.39,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -367,7 +358,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 20.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -383,7 +374,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 19.19,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -430,7 +421,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 11.1,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -459,7 +450,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 15.99,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -473,7 +464,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 11.39,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -500,7 +491,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["ailes", "croquettes"],
     price: 28.79,
     compareAtPrice: null,
-    image: foodChicken,
+    image: "",
     modifierGroups: [
       {
         id: "wings-or-nuggets",
@@ -527,7 +518,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["ailes", "croquettes"],
     price: 35.99,
     compareAtPrice: null,
-    image: foodChicken,
+    image: "",
     modifierGroups: [
       {
         id: "wings-or-nuggets",
@@ -554,7 +545,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["ailes", "croquettes"],
     price: 16.79,
     compareAtPrice: null,
-    image: foodChicken,
+    image: "",
     modifierGroups: [
       {
         id: "wings-or-nuggets",
@@ -581,7 +572,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poulet frit", "poulet"],
     price: 38.39,
     compareAtPrice: 47.99,
-    image: foodChicken,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -597,7 +588,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poulet frit", "poulet"],
     price: 46.07,
     compareAtPrice: 57.59,
-    image: foodChicken,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -613,7 +604,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 25.19,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -629,7 +620,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 20.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -645,7 +636,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 11.4,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -661,7 +652,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 17.99,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -677,7 +668,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 25.19,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -693,7 +684,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 16.79,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -709,7 +700,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 32.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -725,7 +716,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 34.79,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -741,7 +732,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 47.99,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -755,7 +746,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 26.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -769,7 +760,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 26.39,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -784,7 +775,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 27.59,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -800,7 +791,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 31.19,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -816,7 +807,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 28.79,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -832,7 +823,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 28.79,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -848,7 +839,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["trio", "combo", "repas"],
     price: 19.19,
     compareAtPrice: null,
-    image: comboBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -864,7 +855,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["famille", "partage", "groupe"],
     price: 43.19,
     compareAtPrice: null,
-    image: comboPita,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -880,7 +871,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["famille", "partage", "groupe"],
     price: 76.79,
     compareAtPrice: null,
-    image: comboPita,
+    image: "",
     modifierGroups: [
       {
         id: "salad-choice",
@@ -908,7 +899,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["famille", "partage", "groupe"],
     price: 55.19,
     compareAtPrice: null,
-    image: comboPita,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -924,7 +915,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 13.2,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -953,7 +944,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -982,7 +973,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1011,7 +1002,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 13.2,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1040,7 +1031,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1069,7 +1060,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1098,7 +1089,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1127,7 +1118,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 13.8,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1156,7 +1147,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 13.8,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1183,7 +1174,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 14.39,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1199,7 +1190,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 16.79,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1215,7 +1206,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1244,7 +1235,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pizza"],
     price: 13.2,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [
       {
         id: "size-pizza",
@@ -1273,7 +1264,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["deux pizzas", "double"],
     price: 53.99,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1289,7 +1280,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["deux pizzas", "double"],
     price: 33.59,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1305,7 +1296,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["deux pizzas", "double"],
     price: 40.79,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1320,7 +1311,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 44.28,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1335,7 +1326,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 49.74,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1351,7 +1342,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 29.99,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1367,7 +1358,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 34.79,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1383,7 +1374,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 41.99,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1399,7 +1390,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 32.7,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1415,7 +1406,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 35.7,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1433,7 +1424,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 42.6,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1451,7 +1442,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 49.19,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1467,7 +1458,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 33.48,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1483,7 +1474,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 36.12,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1499,7 +1490,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 44.94,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1515,7 +1506,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 51.48,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1531,7 +1522,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 39.59,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1547,7 +1538,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 43.74,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1563,7 +1554,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 48.54,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1579,7 +1570,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 52.74,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1594,7 +1585,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 33.72,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1609,7 +1600,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["promo pizza", "combo pizza"],
     price: 37.08,
     compareAtPrice: null,
-    image: foodPizza,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1623,7 +1614,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1637,7 +1628,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.7,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1651,7 +1642,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1665,7 +1656,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 11.7,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1679,7 +1670,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 11.7,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1693,7 +1684,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["sous-marin", "sandwich"],
     price: 12.7,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1708,7 +1699,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1735,7 +1726,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 5.39,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-3",
@@ -1762,7 +1753,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1790,7 +1781,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1818,7 +1809,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1846,7 +1837,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1875,7 +1866,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1903,7 +1894,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -1930,7 +1921,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 8.09,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-3",
@@ -1956,7 +1947,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 10.79,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-3",
@@ -1983,7 +1974,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["poutine", "frites", "fromage"],
     price: 11.1,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [
       {
         id: "size-poutine",
@@ -2012,7 +2003,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 5.4,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2028,7 +2019,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2044,7 +2035,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 7.19,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [
       {
         id: "size-3",
@@ -2070,7 +2061,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 3.59,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2084,7 +2075,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 9.96,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2098,7 +2089,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2112,7 +2103,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2126,7 +2117,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2140,7 +2131,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 10.8,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2154,7 +2145,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 2.75,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2168,7 +2159,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 5.75,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2182,7 +2173,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 6.3,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2198,7 +2189,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 6.0,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2212,7 +2203,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 4.2,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2226,7 +2217,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 8.4,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2240,7 +2231,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["burger", "hot-dog", "casse-croute"],
     price: 9.96,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -2254,7 +2245,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 10.79,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2279,7 +2270,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 8.99,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2304,7 +2295,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 8.99,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2329,7 +2320,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 10.19,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2354,7 +2345,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 10.79,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2379,7 +2370,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 9.6,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2406,7 +2397,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 17.99,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2454,7 +2445,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 19.19,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2502,7 +2493,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 15.35,
     compareAtPrice: 19.19,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2550,7 +2541,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 15.35,
     compareAtPrice: 19.19,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2598,7 +2589,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 15.35,
     compareAtPrice: 19.19,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2646,7 +2637,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 15.35,
     compareAtPrice: 19.19,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2694,7 +2685,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 15.35,
     compareAtPrice: 19.19,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "plate-style",
@@ -2740,7 +2731,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pita", "wrap", "shawarma", "chich taouk", "gyros", "assiette"],
     price: 10.19,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "bread",
@@ -2767,7 +2758,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.99,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2805,7 +2796,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2843,7 +2834,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2881,7 +2872,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2919,7 +2910,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2957,7 +2948,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 14.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -2995,7 +2986,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 12.6,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -3033,7 +3024,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["salade", "sante"],
     price: 11.4,
     compareAtPrice: null,
-    image: foodPita,
+    image: "",
     modifierGroups: [
       {
         id: "size-2",
@@ -3071,7 +3062,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 19.19,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3087,7 +3078,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 5.15,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3103,7 +3094,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 15.59,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3119,7 +3110,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 17.99,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3135,7 +3126,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 19.19,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3151,7 +3142,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 4.67,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3167,7 +3158,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 5.75,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3183,7 +3174,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 5.75,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3199,7 +3190,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 14.79,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3215,7 +3206,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 15.59,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3231,7 +3222,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 10.19,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3247,7 +3238,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 11.39,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3263,7 +3254,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 11.99,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3279,7 +3270,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 11.99,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3295,7 +3286,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 13.79,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3311,7 +3302,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["tacos", "burrito", "quesadilla", "nachos", "mexicain"],
     price: 11.99,
     compareAtPrice: null,
-    image: foodBurger,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3325,7 +3316,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pates", "spaghetti", "lasagne"],
     price: 20.39,
     compareAtPrice: null,
-    image: menuRotisserie,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3339,7 +3330,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pates", "spaghetti", "lasagne"],
     price: 14.39,
     compareAtPrice: null,
-    image: menuRotisserie,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3353,7 +3344,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["pates", "spaghetti", "lasagne"],
     price: 19.19,
     compareAtPrice: null,
-    image: menuRotisserie,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3369,7 +3360,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3396,7 +3387,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3423,7 +3414,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3450,7 +3441,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3477,7 +3468,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3504,7 +3495,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3531,7 +3522,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3558,7 +3549,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.59,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3585,7 +3576,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.9,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3612,7 +3603,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.9,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3639,7 +3630,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.9,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3666,7 +3657,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 9.9,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "cake-format",
@@ -3693,7 +3684,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 12.0,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3709,7 +3700,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["dessert", "gateau", "sucre"],
     price: 11.56,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3723,7 +3714,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 4.1,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [
       {
         id: "colour",
@@ -3748,7 +3739,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3762,7 +3753,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3776,7 +3767,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3790,7 +3781,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3804,7 +3795,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3818,7 +3809,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3832,7 +3823,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3846,7 +3837,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3860,7 +3851,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["breuvage", "breuvage", "liqueur", "jus", "eau"],
     price: 3.6,
     compareAtPrice: null,
-    image: foodDessert,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3874,7 +3865,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["extra", "sauce", "supplement"],
     price: 3.2,
     compareAtPrice: 4.0,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3890,7 +3881,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["extra", "sauce", "supplement"],
     price: 2.0,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3906,7 +3897,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["extra", "sauce", "supplement"],
     price: 3.25,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [],
   },
   {
@@ -3922,7 +3913,7 @@ export const generatedItems: GeneratedItem[] = [
     aliasesFr: ["extra", "sauce", "supplement"],
     price: 3.99,
     compareAtPrice: null,
-    image: foodPoutine,
+    image: "",
     modifierGroups: [],
   },
 ];

@@ -8,13 +8,6 @@ import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { Reveal, usePointerDepth } from "@/components/motion/reveal";
 import { usePPP } from "@/context/ppp-store";
-import storefront from "@/assets/storefront-night.jpg";
-import crew from "@/assets/team-crew.jpg";
-import foodPizza from "@/assets/food-pizza.jpg";
-import foodChicken from "@/assets/food-chicken.jpg";
-import foodPoutine from "@/assets/food-poutine.jpg";
-import foodPita from "@/assets/food-pita.jpg";
-import foodDessert from "@/assets/food-dessert.jpg";
 import { canonicalUrl, SITE_URL } from "@/config/site";
 import {
   canOrder,
@@ -151,11 +144,8 @@ function AboutPage() {
             <Reveal delay={140} className="relative">
               <div className="clip-rise relative aspect-[4/3] overflow-hidden border border-border sm:aspect-[5/4]">
                 <img
-                  src={storefront}
-                  alt={t(
-                    "A Café Bolon storefront lit up at night in Montréal",
-                    "Une devanture Café Bolon éclairée le soir à Montréal",
-                  )}
+                  src="/brand/cafe-glace.webp"
+                  alt={t("Iced coffee", "Café glacé")}
                   loading="eager"
                   className="h-full w-full object-cover"
                   style={layer(1)}
@@ -240,45 +230,15 @@ function AboutPage() {
               </div>
             </Reveal>
 
-            {/* overlapping editorial food composition */}
-            <Reveal delay={120} className="relative min-w-0">
-              <div className="no-scrollbar -mx-3 flex max-w-[100vw] gap-3 overflow-x-auto px-3 lg:mx-0 lg:block lg:w-full lg:px-0">
-                <figure className="food-pop relative w-[70vw] shrink-0 overflow-hidden border border-border sm:w-80 lg:w-[78%]">
-                  <img
-                    src={foodPizza}
-                    alt=""
-                    loading="lazy"
-                    className="h-52 w-full object-cover sm:h-64 lg:h-80"
-                  />
-                </figure>
-                <figure className="food-pop relative w-[45vw] shrink-0 overflow-hidden border border-border bg-background sm:w-52 lg:absolute lg:-bottom-8 lg:right-0 lg:w-[42%]">
-                  <img
-                    src={foodChicken}
-                    alt=""
-                    loading="lazy"
-                    className="h-40 w-full object-cover lg:h-48"
-                  />
-                </figure>
-                <figure className="food-pop relative w-[38vw] shrink-0 overflow-hidden border border-border bg-background sm:w-44 lg:absolute lg:-left-6 lg:bottom-4 lg:w-[30%]">
-                  <img
-                    src={foodPoutine}
-                    alt=""
-                    loading="lazy"
-                    className="h-32 w-full object-cover lg:h-40"
-                  />
-                </figure>
-                <figure className="food-pop w-[38vw] shrink-0 overflow-hidden border border-border sm:w-44 lg:hidden">
-                  <img src={foodPita} alt="" loading="lazy" className="h-32 w-full object-cover" />
-                </figure>
-                <figure className="food-pop w-[38vw] shrink-0 overflow-hidden border border-border sm:w-44 lg:hidden">
-                  <img
-                    src={foodDessert}
-                    alt=""
-                    loading="lazy"
-                    className="h-32 w-full object-cover"
-                  />
-                </figure>
-              </div>
+            <Reveal delay={120}>
+              <img
+                src="/brand/macarons-cafe.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt={t("Coffee macarons", "Macarons au café")}
+                className="w-full rounded-xl"
+              />
             </Reveal>
           </div>
         </section>
@@ -398,7 +358,7 @@ function AboutPage() {
             title={t("Bring Café Bolon to your city", "Amenez Café Bolon dans votre ville")}
             cta={t("Explore franchising", "Explorer la franchise")}
             to="/franchise"
-            image={storefront}
+            image="/brand/cafe-glace.webp"
           />
           <CampaignPanel
             eyebrow={t("Careers", "Carrières")}
@@ -408,7 +368,7 @@ function AboutPage() {
             )}
             cta={t("See open roles", "Voir les postes")}
             to="/careers"
-            image={crew}
+            image="/brand/macarons-cafe.webp"
             delay={90}
           />
         </section>
@@ -449,14 +409,13 @@ function AboutPage() {
 
 function OpenLocationRow({ loc, index }: { loc: RestaurantLocation; index: number }) {
   const { t } = usePPP();
-  const image = index % 2 === 0 ? foodPizza : foodChicken;
+
   return (
     <Reveal
       delay={index * 90}
       className="grid gap-0 bg-background sm:grid-cols-[minmax(0,14rem)_1fr] lg:grid-cols-[minmax(0,20rem)_1fr]"
     >
       <div className="relative h-36 overflow-hidden sm:h-[13rem]">
-        <img src={image} alt="" loading="lazy" className="h-full w-full object-cover" />
         <span className="absolute left-0 top-0 bg-primary px-2 py-1 font-display text-[0.55rem] uppercase tracking-[0.3em] text-primary-foreground">
           {t("Open location", "Emplacement ouvert")}
         </span>

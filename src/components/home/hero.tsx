@@ -12,21 +12,19 @@ import { usePointerDepth } from "@/components/motion/reveal";
 
 const cravings = [
   { en: "Poutine", fr: "Poutine" },
-  { en: "Chicken", fr: "Poulet" },
+  { en: "Empanadas", fr: "Empanadas" },
   { en: "Pizza", fr: "Pizza" },
-  { en: "Shawarma", fr: "Shawarma" },
-  { en: "Burger", fr: "Burger" },
+  { en: "Nachos", fr: "Nachos" },
+  { en: "Quesadillas", fr: "Quesadillas" },
   { en: "Combos", fr: "Combos" },
 ];
 
 export function Hero() {
   const { lang, mode, setMode, openSearch, openLocationSheet, locationId, t } = usePPP();
   const location = useSelectedLocation();
-  const { containerRef, layer } = usePointerDepth(14);
-  const showcase = menuRepository.getPopularItems(locationId, 3);
+  const { containerRef } = usePointerDepth(14);
   const topDeal = getDiscountedItems(locationId, 1)[0];
   const itemCount = menuRepository.getItems(locationId).length;
-  const [starA, starB, starC] = showcase;
 
   return (
     <section
@@ -53,7 +51,7 @@ export function Hero() {
         <div className="grid gap-4 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-8">
           <div className="min-w-0">
             <p className="rise-in flex flex-wrap items-center gap-x-3 gap-y-1 font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-              <span>{pppBusiness.neighbourhood} · 6280 Somerled</span>
+              <span>NDG · Saint-Léonard</span>
               {pppBusiness.googleProfile.rating != null && (
                 <span className="inline-flex items-center gap-1 text-muted-foreground">
                   <Star className="h-3 w-3 fill-current text-accent" />
@@ -74,8 +72,8 @@ export function Hero() {
               style={{ animationDelay: "280ms" }}
             >
               {t(
-                `Chicken · pizza · poutine, from our NDG kitchen — ${itemCount} items, pickup or delivery.`,
-                `Poulet · pizza · poutine, de notre cuisine NDG — ${itemCount} articles, cueillette ou livraison.`,
+                `Empanadas, nachos and quesadillas in Montréal. Browse ${itemCount} menu items.`,
+                `Empanadas, nachos et quesadillas à Montréal. Découvrez les ${itemCount} articles du menu.`,
               )}
             </p>
 
@@ -189,49 +187,28 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Layered advertising composition — desktop only, real products */}
-          <div className="relative hidden h-[30rem] lg:block">
-            {starA && (
-              <Link
-                to="/order"
-                search={orderSearch({ item: starA.id })}
-                className="press-tap food-motion zoom-reveal hero-float absolute left-2 top-4 block h-64 w-64 overflow-hidden rounded-full border-4 border-background shadow-2xl focus-ppp xl:h-72 xl:w-72"
-                style={layer(1)}
-              >
-                <MenuItemImage
-                  src={starA.image}
-                  alt={localizedName(starA, lang)}
-                  size="hero"
-                  priority
-                />
-              </Link>
-            )}
-            {starB && (
-              <Link
-                to="/order"
-                search={orderSearch({ item: starB.id })}
-                className="press-tap food-motion zoom-reveal hero-float-slow absolute right-4 top-0 z-10 block h-48 w-48 overflow-hidden border-4 border-background shadow-2xl focus-ppp xl:h-56 xl:w-56"
-                style={{ animationDelay: "120ms", ...layer(1.9) }}
-              >
-                <MenuItemImage src={starB.image} alt={localizedName(starB, lang)} size="hero" />
-              </Link>
-            )}
-            {starC && (
-              <Link
-                to="/order"
-                search={orderSearch({ item: starC.id })}
-                className="press-tap food-motion zoom-reveal drift-y absolute bottom-4 right-10 z-20 block h-56 w-56 overflow-hidden rounded-full border-4 border-background shadow-2xl focus-ppp"
-                style={{ animationDelay: "200ms", ...layer(2.6) }}
-              >
-                <MenuItemImage src={starC.image} alt={localizedName(starC, lang)} size="hero" />
-              </Link>
-            )}
+          <div className="relative grid grid-cols-2 items-center gap-3 lg:h-[28rem]">
+            <img
+              src="/brand/cafe-glace.webp"
+              width="800"
+              height="600"
+              fetchPriority="high"
+              alt={t("Iced coffee", "Café glacé", "Café helado")}
+              className="w-full rounded-xl border border-border"
+            />
+            <img
+              src="/brand/macarons-cafe.webp"
+              width="800"
+              height="600"
+              decoding="async"
+              alt={t("Coffee macarons", "Macarons au café", "Macarones de café")}
+              className="w-full rounded-xl border border-border lg:translate-y-12"
+            />
             {topDeal && (
               <Link
                 to="/order"
                 search={orderSearch({ item: topDeal.item.id })}
                 className="press-tap sale-pop card-lift absolute bottom-16 left-0 z-30 block max-w-[15rem] border border-border bg-background p-4 shadow-2xl focus-ppp"
-                style={layer(3.2)}
               >
                 <span className="inline-block bg-primary px-2 py-0.5 text-[0.6rem] font-bold uppercase tracking-widest text-primary-foreground">
                   −{topDeal.percent}%

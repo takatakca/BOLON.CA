@@ -143,28 +143,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient; bran
 });
 
 function pppHead() {
+  const { title, description } = brandSeo(currentBrand());
   return {
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Café Bolon Montreal NDG | Poulet, Pizza & Poutine" },
+      { title },
       {
         name: "description",
-        content:
-          "Order Café Bolon Montreal (Notre-Dame-de-Grâce) for pickup or delivery. Rotisserie chicken, pizza, poutine, shawarma combos, Café Bolon Rewards and gift cards.",
+        content: description,
       },
       { name: "author", content: "Café Bolon Montreal" },
-      { property: "og:title", content: "Café Bolon Montreal NDG | Poulet, Pizza & Poutine" },
+      { property: "og:title", content: title },
       {
         property: "og:description",
-        content:
-          "Order pickup or delivery from 6280 Av. Somerled, Notre-Dame-de-Grâce, and earn Café Bolon Rewards.",
+        content: description,
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0a0a0a" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-title", content: "Café Bolon NDG" },
+      { name: "apple-mobile-web-app-title", content: "Café Bolon" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
     ],
     links: [

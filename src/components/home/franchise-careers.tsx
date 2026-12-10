@@ -1,7 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
-import crew from "@/assets/team-crew.jpg";
-import storefront from "@/assets/storefront-night.jpg";
 import { usePPP } from "@/context/ppp-store";
 import { Reveal } from "@/components/motion/reveal";
 
@@ -15,12 +13,6 @@ export function FranchiseCareers() {
   return (
     <>
       <section id="franchise" className="relative isolate overflow-hidden border-y border-border">
-        <img
-          src={storefront}
-          alt=""
-          loading="lazy"
-          className="ken-burns absolute inset-0 h-full w-full object-cover opacity-30"
-        />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/40" />
         <Reveal className="relative mx-auto flex max-w-[110rem] flex-col items-start gap-4 px-3 py-12 sm:px-6 lg:py-16">
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
@@ -48,13 +40,7 @@ export function FranchiseCareers() {
       </section>
 
       <section className="mx-auto max-w-[110rem] px-3 py-10 sm:px-6 lg:py-14">
-        <Reveal clip className="relative overflow-hidden border border-border">
-          <img
-            src={crew}
-            alt=""
-            loading="lazy"
-            className="ken-burns h-64 w-full object-cover sm:h-80"
-          />
+        <Reveal clip className="relative min-h-56 overflow-hidden border border-border">
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-4 p-5 lg:p-8">
             <div>

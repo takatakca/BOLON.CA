@@ -61,7 +61,9 @@ writeFileSync(
   JSON.stringify({ source: "Catalogue produits maître v3", items: out }, null, 1) + "\n",
 );
 const odd = out.filter((o) => !o.platformMatchesShelf).map((o) => o.name);
-console.log(`${out.length} items written; ${odd.length} where platform ≠ shelf ×1.20: ${odd.join(" | ")}`);
+console.log(
+  `${out.length} items written; ${odd.length} where platform ≠ shelf ×1.20: ${odd.join(" | ")}`,
+);
 if (errors.length) {
   console.error(`No price for: ${errors.join(" | ")}`);
   process.exit(1);

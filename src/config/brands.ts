@@ -123,19 +123,13 @@ export interface Brand {
  */
 export const GROUP_PHONE = { display: "(450) 999-4999", e164: "+14509994999" } as const;
 
-/**
- * Clover Online Ordering page of the On2GO.ca merchant: the first "Commander" button of every brand that cooks at
- * NDG (pickup at Somerled). Saint-Léonard has no Clover ordering, so it is never shown for that kitchen alone.
- * Google agent, 2026-10-09 (private/google/ORDER_LINKS.md). The build variable VITE_CLOVER_ONLINE_ORDERING_URL
- * can replace it.
- */
+/** Enable the hosted pickup button only after the restaurant and collection address are verified. */
 export const CLOVER_ONLINE_ORDERING_URL: string | null =
-  (import.meta.env?.["VITE_CLOVER_ONLINE_ORDERING_URL"] as string | undefined)?.trim() ||
-  "https://www.clover.com/online-ordering/6280";
+  (import.meta.env?.["VITE_CLOVER_ONLINE_ORDERING_URL"] as string | undefined)?.trim() || null;
 
 /**
  * Kitchen facts: canonical copy in the project fact sheet (restaurants/fact-sheet.md).
- * Café Bolon: 11:00–23:00 every day at both kitchens (COMPANY-INFORMATION.md v3; the 16:00–03:00 exception is Café Bolon NDG only).
+ * Café Bolon: 11:00–23:00 every day at both kitchens (COMPANY-INFORMATION.md v3; the 16:00–03:00 exception is PPP NDG only).
  * The third location is not listed: its status is not decided (docs/BLOCAGES.md #3).
  */
 export const KITCHENS: Record<KitchenId, Kitchen> = {

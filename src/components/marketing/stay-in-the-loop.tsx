@@ -13,6 +13,8 @@ export function StayInTheLoop({ compact = false }: { compact?: boolean }) {
   const [emailOffers, setEmailOffers] = useState(false);
   const [smsOffers, setSmsOffers] = useState(false);
 
+  if (!marketingPersistenceEnabled) return null;
+
   return (
     <form
       onSubmit={(e) => e.preventDefault()}

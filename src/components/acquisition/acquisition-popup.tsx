@@ -9,7 +9,6 @@ import { GOOGLE_SIGN_IN_ENABLED } from "@/config/auth-flags";
 import { GoogleButton } from "@/components/auth/google-button";
 import { track } from "@/lib/analytics";
 import { useAcquisitionPopup } from "./use-acquisition-popup";
-import popupFood from "@/assets/menu-rotisserie.jpg";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -100,8 +99,8 @@ export function AcquisitionPopup() {
         {/* Food panel — real Café Bolon catalog photography, cropped and vignetted */}
         <div className="relative h-[180px] shrink-0 overflow-hidden sm:h-auto sm:w-[44%]">
           <img
-            src={popupFood}
-            alt="Café Bolon rotisserie plate"
+            src="/brand/cafe-glace.webp"
+            alt=""
             className="image-in h-full w-full object-cover object-center"
             loading="lazy"
             decoding="async"

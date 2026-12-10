@@ -1,3 +1,4 @@
+import { menuItems } from "@/data/menu";
 import { describe, expect, it } from "vitest";
 import {
   deviceScope,
@@ -12,12 +13,15 @@ const KEY = "k".repeat(40);
 const OTHER = "o".repeat(40);
 
 describe("MontrealHub app catalog", () => {
-  const catalog = mobileCatalog("https://pppmtl.com", { onlineOrdering: true, interac: false });
+  const catalog = mobileCatalog("https://bolon.ca", { onlineOrdering: true, interac: false });
 
-  it("lists the real menu with absolute photo links", () => {
+  it("lists dishes with an absolute verified photo URL or empty media fields", () => {
     expect(catalog.items.length).toBeGreaterThan(100);
     for (const item of catalog.items) {
-      expect(item.image.startsWith("https://pppmtl.com/")).toBe(true);
+      const source = menuItems.find((dish) => dish.id === item.id);
+      expect(source).toBeDefined();
+      expect(item.image).toBe(source?.image ? new URL(source.image, "https://bolon.ca").href : "");
+      if (!source?.image) expect(item.thumb).toBe("");
       expect(item.name.fr.length).toBeGreaterThan(0);
     }
     expect(catalog.categories.every((c) => c.count > 0)).toBe(true);
@@ -39,7 +43,7 @@ describe("MontrealHub app catalog", () => {
   });
 
   it("turns Interac off when online ordering is off", () => {
-    const off = mobileCatalog("https://pppmtl.com", { onlineOrdering: false, interac: true });
+    const off = mobileCatalog("https://bolon.ca", { onlineOrdering: false, interac: true });
     expect(off.checkout.interac).toBe(false);
     expect(off.checkout.card).toBe(false);
   });

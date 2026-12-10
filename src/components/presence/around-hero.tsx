@@ -1,4 +1,3 @@
-import storefrontNight from "@/assets/storefront-night.jpg";
 import { PlatformMark } from "@/components/presence/platform-mark";
 import { usePointerDepth } from "@/components/motion/reveal";
 import { usePPP } from "@/context/ppp-store";
@@ -61,11 +60,8 @@ export function AroundHero() {
       <div ref={containerRef} className="relative min-w-0">
         <div className="relative overflow-hidden border border-border" style={layer(0.4)}>
           <img
-            src={storefrontNight}
-            alt={t(
-              "The Café Bolon storefront in Notre-Dame-de-Grâce at night",
-              "La devanture de Café Bolon à Notre-Dame-de-Grâce, le soir",
-            )}
+            src="/brand/cafe-glace.webp"
+            alt={t("Iced coffee", "Café glacé")}
             loading="eager"
             decoding="async"
             className="aspect-[4/3] w-full object-cover sm:aspect-[16/10]"

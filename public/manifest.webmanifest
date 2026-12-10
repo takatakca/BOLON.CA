@@ -1,14 +1,14 @@
 {
   "name": "Café Bolon",
   "short_name": "Café Bolon",
-  "description": "Order chicken, pizza and poutine from Café Bolon, Notre-Dame-de-Grâce.",
+  "description": "Menu de Café Bolon à Notre-Dame-de-Grâce et à Saint-Léonard.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0a0a0a",
   "theme_color": "#0a0a0a",
-  "lang": "en-CA",
+  "lang": "fr-CA",
   "categories": [
     "food",
     "shopping"
@@ -29,15 +29,15 @@
   ],
   "shortcuts": [
     {
-      "name": "Order now",
+      "name": "Commander",
       "url": "/order"
     },
     {
-      "name": "Full menu",
+      "name": "Menu",
       "url": "/menu"
     },
     {
-      "name": "Deals",
+      "name": "Offres",
       "url": "/offers"
     }
   ]

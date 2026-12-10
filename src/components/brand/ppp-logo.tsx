@@ -1,11 +1,4 @@
 import { useBrand } from "@/context/brand";
-import { brandMarkSvg } from "@/components/brand/brand-mark";
-
-/**
- * The brand mark of the site. No official Café Bolon logo file is in the repo yet (docs/BLOCAGES.md), so the
- * text-logo mark (brand-mark.ts, built from brand config) is shown everywhere; when the real logo file is
- * supplied, put it in public/brand/ and render it here.
- */
 
 export type PPPLogoVariant = "header" | "footer" | "appIcon" | "promo" | "account";
 
@@ -29,10 +22,12 @@ export function PPPLogo({
   const brand = useBrand();
   return (
     <span className="flex items-center gap-2">
-      <span
-        className={`block shrink-0 [&>svg]:h-full [&>svg]:w-full ${MARK_BOX[variant]} ${className}`}
-        // Built from the brand config only (no user input).
-        dangerouslySetInnerHTML={{ __html: brandMarkSvg(brand) }}
+      <img
+        src="/brand/logo-cafe-bolon.webp"
+        alt={withWordmark ? "" : brand.name}
+        width={180}
+        height={180}
+        className={`block shrink-0 object-contain ${MARK_BOX[variant]} ${className}`}
       />
       {withWordmark && (
         <span className="font-display text-lg uppercase leading-none tracking-wide">

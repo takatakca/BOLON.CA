@@ -52,7 +52,9 @@ export function ProductCard({
             className="h-32 w-full transition-transform duration-500 ease-out group-hover:-translate-y-1.5 group-hover:scale-[1.10] sm:h-36"
           />
           {(discount ?? badge) && (
-            <span className="absolute left-0 top-0 flex flex-col items-start gap-0.5">
+            <span
+              className={`${item.image ? "absolute left-0 top-0" : "relative"} flex flex-col items-start gap-0.5`}
+            >
               {discount && (
                 <span className="sale-pop bg-primary px-1.5 py-0.5 text-[0.55rem] font-bold uppercase tracking-widest text-primary-foreground">
                   {discount}% {t("off", "rabais")}
@@ -67,7 +69,7 @@ export function ProductCard({
           )}
         </span>
 
-        <span className="flex min-w-0 flex-1 flex-col p-2.5">
+        <span className={`flex min-w-0 flex-1 flex-col p-2.5 ${item.image ? "" : "pr-10"}`}>
           <span className="line-clamp-2 block min-h-[2.2rem] font-display text-sm uppercase leading-tight sm:text-base">
             {name}
           </span>
