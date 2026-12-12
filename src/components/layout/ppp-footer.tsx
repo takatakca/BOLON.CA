@@ -1,7 +1,6 @@
 import { MapPin, Phone } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
-import { pppBusiness } from "@/config/business";
 import { orderingChannels } from "@/config/external-presence";
 import { canOrder, locationSocial } from "@/config/locations";
 import { trackExternalOrder, trackSocialLink } from "@/lib/analytics";
@@ -33,6 +32,7 @@ const companyLinks: Array<{ key: TranslationKey; href: string }> = [
 const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.help", href: "/help" },
   { key: "footer.faq", href: "/faq" },
+  { key: "footer.privacy", href: "/privacy.html" },
   { key: "navigation.support", href: "/support" },
   { key: "navigation.trackOrder", href: "/track" },
   { key: "navigation.myOrders", href: "/orders" },
@@ -162,40 +162,41 @@ function PPPOwnFooter() {
                 {tr("navigation.order")}
               </h3>
               <ul className="mt-3 space-y-2">
-                <li>
-                  <Link
-                    to="/order"
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
-                  >
-                    {t("Café Bolon Direct", "Café Bolon Direct")}
-                  </Link>
-                </li>
-                {locationChannels.length > 0 ? (
-                  locationChannels.map((c) => {
-                    const meta = channelMeta[c.id];
-                    return (
-                      <li key={c.id}>
-                        <a
-                          href={c.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          onClick={() => trackExternalOrder(c.id)}
-                          className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
-                        >
-                          {meta?.name ?? c.id}
-                        </a>
-                      </li>
-                    );
-                  })
-                ) : (
-                  <li className="text-sm text-muted-foreground">
-                    {t(
-                      "Café Bolon Direct only",
-                      "Café Bolon Direct seulement",
-                      "Solo Café Bolon Direct",
-                    )}
+                {orderable ? (
+                  <li>
+                    <Link
+                      to="/order"
+                      className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
+                    >
+                      Café Bolon Direct
+                    </Link>
                   </li>
-                )}
+                ) : location.lifecycleStatus === "open" && location.phone ? (
+                  <li>
+                    <a
+                      href={`tel:${location.phone.e164}`}
+                      className="text-sm text-muted-foreground hover:text-foreground focus-ppp"
+                    >
+                      {t("Call to order", "Commander par téléphone", "Pedir por teléfono")}
+                    </a>
+                  </li>
+                ) : null}
+                {locationChannels.map((c) => {
+                  const meta = channelMeta[c.id];
+                  return (
+                    <li key={c.id}>
+                      <a
+                        href={c.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => trackExternalOrder(c.id)}
+                        className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
+                      >
+                        {meta?.name ?? c.id}
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
 
@@ -268,7 +269,7 @@ function PPPOwnFooter() {
           <LanguageSwitcher variant="compact" />
         </div>
         <p className="border-t border-border py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
-          © {new Date().getFullYear()} {pppBusiness.displayName}
+          © {new Date().getFullYear()} {location.displayName}
         </p>
       </div>
     </footer>

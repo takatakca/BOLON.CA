@@ -1,5 +1,27 @@
 # Café Bolon — relève du 10 décembre 2026
 
+## Publication de bolon.ca — contrôle du 12 décembre 2026
+
+**Suspendre la copie du ZIP MochaHost.** À 11 h 42 HNE, les deux hôtes HTTPS ont renvoyé `service=bmbd`, `commit=2d547be0f50e200a4da926d0d208ee5696ef772a` sur `/healthz`. La note Drive du 11 décembre indique un service partagé sur Coolify. La cible réelle doit être confirmée dans la configuration d’hébergement. La procédure MochaHost du 10 décembre ci-dessous est historique.
+
+L’accueil affiche le 450-999-4999 et 193 articles. Le menu présente 193 libellés distincts en cartes et trois promotions par téléphone, en plus des répétitions de la section populaire. Le ZIP statique contient 198 fiches. Les deux catalogues ne sont pas interchangeables. Les 11 URL du sitemap public répondent 200. Des écarts de marque persistent dans les titres des trois pages d’emplacement, la consigne « Appelez BMBD NDG » du menu et les documents de confidentialité et de suppression de données. Le chemin historique /meal-listing/ passe par une 307 vers /meal-listing puis échoue en 404.
+
+### Liste de contrôle pour Matt et l’opérateur
+
+1. **Identifier la cible.** Dans Coolify, relever en lecture seule l’application qui porte `bolon.ca` et `www.bolon.ca`, son dépôt, sa branche, sa révision, son image et les règles du proxy pour ces deux noms. Vérifier la correspondance avec les deux réponses /healthz. Conserver les valeurs opérationnelles privées. Si le domaine relève d’un service partagé, isoler chaque changement aux deux hôtes Bolon.
+2. **Choisir la portée.** Pour rétablir seulement le lien historique, faire préparer sur la cible active une redirection permanente de `^/meal-listing/?$` vers `/menu` sur le même hôte, en conservant les paramètres utiles. Faire corriger les textes et les pages légales de Bolon sur la cible active. La PR nº 1 de BOLON.CA contient déjà la redirection dans son propre serveur. Sa fusion seule ne prouve aucune mise à jour du service partagé.
+3. **Avant un remplacement complet**, valider avec Matt la source du catalogue, les écarts de prix, de canal et d’adresse de collecte, les deux succursales et les contenus approuvés. Vérifier que la future cible conserve les parcours requis, les documents légaux, le sitemap et le consentement. En cas de bascule vers l’application autonome, valider séparément PostgreSQL, la restauration, les notifications et les intégrations autorisées. Obtenir le feu vert de Matt sur la cible et la révision exactes.
+4. **Sauvegarder.** Relever la configuration de routage, le dernier déploiement fonctionnel, l’image réutilisable et les réponses de référence sur les deux domaines. Préparer la restauration avant de publier. Vérifier que les contrôles CI portent sur la révision choisie. Si la cible ou son contenu a changé, refaire la comparaison avant de continuer.
+5. **Publier sur la cible approuvée.** Pour le correctif limité, appliquer la règle aux deux hôtes Bolon uniquement. Pour une bascule applicative, vérifier d’abord la version sur un accès de prévisualisation, puis rattacher les deux hôtes à la cible validée. Conserver les autres domaines du service partagé.
+6. **Vérifier depuis une connexion neuve.** Sur les deux hôtes, vérifier le certificat sans avertissement, la redirection HTTP vers HTTPS, l’accueil et /menu en 200. /menu/ doit aboutir à /menu. /meal-listing et /meal-listing/ doivent aboutir au menu en 200 après redirection permanente du chemin historique. Vérifier le service et le SHA attendus sur /healthz, robots.txt, toutes les URL de sitemap.xml, les titres des emplacements et les deux pages légales. À 375 et 1440 px, confirmer téléphone, catalogue approuvé, promotions, destinations par cuisine, consentement et retrait. Sans passer de commande, vérifier qu’une sélection de Saint-Léonard persiste après rechargement et ne propose aucun lien Uber ni commande directe de NDG.
+7. **Revenir en arrière en cas d’échec.** Rétablir la règle, le routage ou l’image sauvegardée selon le changement effectué. Relire les deux hôtes et consigner l’heure, les URL, les codes et les révisions avant et après dans GitHub et Drive.
+
+**Cas distinct d’un retour expressément autorisé à la vitrine statique.** Vérifier dans cPanel la racine effective de bolon.ca et des deux noms, puis sauvegarder hors du répertoire public les fichiers à remplacer et l’inventaire des fichiers absents. Vérifier le ZIP du 10 décembre (57 432 octets, SHA-256 `7a220cefb2e60fa11eb025bc888dd19fdd46cf9276f0b0999dbfe1ebad44cf5b`). Examiner les 11 fichiers hors racine. Ce paquet n’inclut ni serveur /healthz ni pages légales, et son sitemap se limite à l’accueil. Réconcilier ces écarts et le catalogue avant toute autorisation de retour au statique. Si une version mise à jour est approuvée, vérifier sa nouvelle empreinte, publier les ressources puis les deux alias et le fichier index.html en dernier. Les deux alias statiques utilisent un rafraîchissement HTML vers /#menu. Au moindre écart, restaurer les fichiers précédents et retirer seulement les ajouts identifiés lors de la sauvegarde.
+
+---
+
+## Historique du 10 décembre
+
 **Statut ouvert.** Le domaine sert une vitrine HTML statique. La PR nº 1 contient l’application TanStack destinée à la relève. Le SHA applicatif de production reste inconnu. Le numéro demandé pour le client est le 450-999-4999.
 
 ## Vérifications de la vitrine et des destinations
