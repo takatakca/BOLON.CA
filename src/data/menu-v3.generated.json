@@ -1,0 +1,1391 @@
+{
+ "source": "Catalogue produits maître v3",
+ "items": [
+  {
+   "name": "6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+   "category": "Ailes de Poulet ou Croquettes",
+   "shelfCents": 1399,
+   "platformCents": 1679,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+   "category": "Ailes de Poulet ou Croquettes",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL)",
+   "category": "Ailes de Poulet ou Croquettes",
+   "shelfCents": 2399,
+   "platformCents": 2879,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL)",
+   "category": "Ailes de Poulet ou Croquettes",
+   "shelfCents": 2999,
+   "platformCents": 3599,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+   "category": "Poulet frit",
+   "shelfCents": 1499,
+   "platformCents": 1799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+   "category": "Poulet frit",
+   "shelfCents": 1799,
+   "platformCents": 2159,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS)",
+   "category": "Poulet frit",
+   "shelfCents": 3999,
+   "platformCents": 4799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS)",
+   "category": "Poulet frit",
+   "shelfCents": 4799,
+   "platformCents": 5759,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #1 — 2 hamburgers + frite + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #4 — 2 burgers poulet + frite + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2099,
+   "platformCents": 2519,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2099,
+   "platformCents": 2519,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #7 — 2 hot-dogs Vapeur + frite + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 950,
+   "platformCents": 1140,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #8 — 2 hot-dogs Michigan + frites + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1399,
+   "platformCents": 1679,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 1499,
+   "platformCents": 1799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2699,
+   "platformCents": 3239,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2899,
+   "platformCents": 3479,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages",
+   "category": "Trios #1 à #18",
+   "shelfCents": 3999,
+   "platformCents": 4799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #13 — Pizza-Ghetti",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2199,
+   "platformCents": 2639,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #14 — Pizza César",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2199,
+   "platformCents": 2639,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #15 — Pizza Lasagne",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2299,
+   "platformCents": 2759,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #16 — Lasagne + salade du chef + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2299,
+   "platformCents": 2759,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #17 — Spaghetti + salade du chef + breuvage",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2199,
+   "platformCents": 2639,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Trio #18 — Deux salades protéinées + 2 breuvages",
+   "category": "Trios #1 à #18",
+   "shelfCents": 2399,
+   "platformCents": 2879,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Tacos Trio Familiale",
+   "category": "Family Combos",
+   "shelfCents": 3599,
+   "platformCents": 4319,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "4 Assiettes Libanais au Choix",
+   "category": "Family Combos",
+   "shelfCents": 6399,
+   "platformCents": 7679,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "4 Pita Libanais Trio au Choix",
+   "category": "Family Combos",
+   "shelfCents": 4599,
+   "platformCents": 5519,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Napolitaine",
+   "category": "Pizza",
+   "shelfCents": 1000,
+   "platformCents": 1200,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Végétarienne",
+   "category": "Pizza",
+   "shelfCents": 1100,
+   "platformCents": 1320,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Toute Garnie",
+   "category": "Pizza",
+   "shelfCents": 1100,
+   "platformCents": 1320,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Pepperonata",
+   "category": "Pizza",
+   "shelfCents": 1100,
+   "platformCents": 1320,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Poulet",
+   "category": "Pizza",
+   "shelfCents": 1150,
+   "platformCents": 1380,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Bacon",
+   "category": "Pizza",
+   "shelfCents": 1150,
+   "platformCents": 1380,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Shawarma",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Shish Taouk",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Tacos",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Gyros",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pizza Philly Steak",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pain Magique",
+   "category": "Pizza",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pain Magique Fromage",
+   "category": "Pizza",
+   "shelfCents": 1399,
+   "platformCents": 1679,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2x Pizza Petite 10\"",
+   "category": "Double 2x Pizza",
+   "shelfCents": 2799,
+   "platformCents": 3359,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2x Pizza Moyenne 12\"",
+   "category": "Double 2x Pizza",
+   "shelfCents": 3399,
+   "platformCents": 4079,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2x Pizza Large 14\"",
+   "category": "Double 2x Pizza",
+   "shelfCents": 4499,
+   "platformCents": 5399,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo A — Pizza Petite 10\" + petite poutine",
+   "category": "Promo Pizza",
+   "shelfCents": 2499,
+   "platformCents": 2999,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo B — Pizza Moyenne 12\" + moyenne poutine",
+   "category": "Promo Pizza",
+   "shelfCents": 2899,
+   "platformCents": 3479,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo C — Pizza Large 14\" + grande poutine",
+   "category": "Promo Pizza",
+   "shelfCents": 3499,
+   "platformCents": 4199,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 2725,
+   "platformCents": 3270,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 2975,
+   "platformCents": 3570,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 3550,
+   "platformCents": 4260,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 4099,
+   "platformCents": 4919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 2790,
+   "platformCents": 3348,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 3010,
+   "platformCents": 3612,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 3745,
+   "platformCents": 4494,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 4290,
+   "platformCents": 5148,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #9 — Pizza Bambino + sous-marin + Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 2810,
+   "platformCents": 3372,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #10 — Pizza Petite + sous-marin + Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 3090,
+   "platformCents": 3708,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #11 — Pizza Moyenne + sous-marin + Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 3690,
+   "platformCents": 4428,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Combo #12 — Pizza Large + sous-marin + Pepsi",
+   "category": "Promo Pizza",
+   "shelfCents": 4145,
+   "platformCents": 4974,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2 Pizzas COMBO DELUXE — 2x Bambino",
+   "category": "Promo Pizza",
+   "shelfCents": 3299,
+   "platformCents": 3959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2 Pizzas COMBO DELUXE — 2x Petite",
+   "category": "Promo Pizza",
+   "shelfCents": 3645,
+   "platformCents": 4374,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2 Pizzas COMBO DELUXE — 2x Moyenne",
+   "category": "Promo Pizza",
+   "shelfCents": 4045,
+   "platformCents": 4854,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "2 Pizzas COMBO DELUXE — 2x Large",
+   "category": "Promo Pizza",
+   "shelfCents": 4395,
+   "platformCents": 5274,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Promo — Une pizza large 14\" (emporter seulement)",
+   "category": "Menu promotionnel",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Promo — Repas familial (emporter seulement)",
+   "category": "Menu promotionnel",
+   "shelfCents": 4099,
+   "platformCents": 4919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Promo — Super familial (emporter seulement)",
+   "category": "Menu promotionnel",
+   "shelfCents": 5999,
+   "platformCents": 7199,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Pepperoni — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Pepperoni — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1600,
+   "platformCents": 1920,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Shawarma — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 950,
+   "platformCents": 1140,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Shawarma — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1750,
+   "platformCents": 2100,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Shish Taouk — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 950,
+   "platformCents": 1140,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Shish Taouk — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1750,
+   "platformCents": 2100,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Steak — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 935,
+   "platformCents": 1122,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Steak — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1675,
+   "platformCents": 2010,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Poulet — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 935,
+   "platformCents": 1122,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Poulet — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1675,
+   "platformCents": 2010,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Gyros — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 935,
+   "platformCents": 1122,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Gyros — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1675,
+   "platformCents": 2010,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Tacos — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 935,
+   "platformCents": 1122,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Tacos — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1675,
+   "platformCents": 2010,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Végétarienne — 7\"",
+   "category": "Sous-Marins",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sous-marin Végétarienne — 14\"",
+   "category": "Sous-Marins",
+   "shelfCents": 1600,
+   "platformCents": 1920,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Frites Maison",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 449,
+   "platformCents": 539,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine classique",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 699,
+   "platformCents": 839,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Tacos",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Toute Garnie",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Gyros",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Italienne",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Steak",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 756,
+   "platformCents": 1080,
+   "platformMatchesShelf": false
+  },
+  {
+   "name": "Poutine Shish Taouk",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 925,
+   "platformCents": 1110,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Hot-dog",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Bacon",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Frites Sauce",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 674,
+   "platformCents": 809,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Frites Michigan",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 899,
+   "platformCents": 1079,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Poutine Shawarma",
+   "category": "FRITES/POUTINES",
+   "shelfCents": 925,
+   "platformCents": 1110,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Big Matt",
+   "category": "Casse-Croûte",
+   "shelfCents": 1000,
+   "platformCents": 1200,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Rondelles d'oignon",
+   "category": "Casse-Croûte",
+   "shelfCents": 599,
+   "platformCents": 719,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Hot-dog Toasté",
+   "category": "Casse-Croûte",
+   "shelfCents": 299,
+   "platformCents": 359,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Samoussa 2(MCX)",
+   "category": "Casse-Croûte",
+   "shelfCents": 450,
+   "platformCents": 540,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Empanadas",
+   "category": "Casse-Croûte",
+   "shelfCents": 450,
+   "platformCents": 540,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Végé Burger",
+   "category": "Casse-Croûte",
+   "shelfCents": 830,
+   "platformCents": 996,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burger Poulet",
+   "category": "Casse-Croûte",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burger Poisson",
+   "category": "Casse-Croûte",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Philly Burger",
+   "category": "Casse-Croûte",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Sloppy Joe",
+   "category": "Casse-Croûte",
+   "shelfCents": 900,
+   "platformCents": 1080,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Hot-dog Vapeur",
+   "category": "Casse-Croûte",
+   "shelfCents": 229,
+   "platformCents": 275,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Hot-dog Michigan",
+   "category": "Casse-Croûte",
+   "shelfCents": 479,
+   "platformCents": 575,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Hot-dog Suprême",
+   "category": "Casse-Croûte",
+   "shelfCents": 525,
+   "platformCents": 630,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pâté jamaïcain",
+   "category": "Casse-Croûte",
+   "shelfCents": 350,
+   "platformCents": 420,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Hamburger",
+   "category": "Casse-Croûte",
+   "shelfCents": 700,
+   "platformCents": 840,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheeseburger",
+   "category": "Casse-Croûte",
+   "shelfCents": 830,
+   "platformCents": 996,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Shish Taouk",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 749,
+   "platformCents": 899,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Viande Tacos",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 949,
+   "platformCents": 1139,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Souvlaki Porc",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 899,
+   "platformCents": 1079,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Shawarma",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 749,
+   "platformCents": 899,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Gyros",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 849,
+   "platformCents": 1019,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Souvlaki Poulet",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 899,
+   "platformCents": 1079,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Végétarien",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 800,
+   "platformCents": 960,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Shawarma",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1499,
+   "platformCents": 1799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Shish Taouk",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1499,
+   "platformCents": 1799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Viande Tacos",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Gyros",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1599,
+   "platformCents": 1919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Souvlaki Porc",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Souvlaki Poulet",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Végétarien",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1550,
+   "platformCents": 1860,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Assiette Mixte — Shish Taouk & Shawarma",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 1599,
+   "platformCents": 1919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pita / Wrap Mixte — Shish Taouk & Shawarma",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 849,
+   "platformCents": 1019,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Brochette de Poulet",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 500,
+   "platformCents": 600,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Brochette de Porc",
+   "category": "Pita / Wrap / Assiette",
+   "shelfCents": 500,
+   "platformCents": 600,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Grecque",
+   "category": "Salades",
+   "shelfCents": 1249,
+   "platformCents": 1499,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Steak",
+   "category": "Salades",
+   "shelfCents": 1200,
+   "platformCents": 1440,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Shish Taouk",
+   "category": "Salades",
+   "shelfCents": 1200,
+   "platformCents": 1440,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Shawarma",
+   "category": "Salades",
+   "shelfCents": 1200,
+   "platformCents": 1440,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Poulet",
+   "category": "Salades",
+   "shelfCents": 1200,
+   "platformCents": 1440,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Gyros",
+   "category": "Salades",
+   "shelfCents": 1200,
+   "platformCents": 1440,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade César",
+   "category": "Salades",
+   "shelfCents": 1050,
+   "platformCents": 1260,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Salade Maison",
+   "category": "Salades",
+   "shelfCents": 950,
+   "platformCents": 1140,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Nachos Steak",
+   "category": "Mexicain",
+   "shelfCents": 1599,
+   "platformCents": 1919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Quesadillas Steak",
+   "category": "Mexicain",
+   "shelfCents": 1299,
+   "platformCents": 1559,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Tacos Boeuf (Viande Hache)",
+   "category": "Mexicain",
+   "shelfCents": 429,
+   "platformCents": 515,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Quesadillas Bœuf",
+   "category": "Mexicain",
+   "shelfCents": 1249,
+   "platformCents": 1499,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Quesadillas Poulet",
+   "category": "Mexicain",
+   "shelfCents": 1299,
+   "platformCents": 1559,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Nachos Bœuf",
+   "category": "Mexicain",
+   "shelfCents": 1499,
+   "platformCents": 1799,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Nachos Poulet",
+   "category": "Mexicain",
+   "shelfCents": 1599,
+   "platformCents": 1919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Tacos Haricots Noir",
+   "category": "Mexicain",
+   "shelfCents": 389,
+   "platformCents": 467,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Tacos Poulet",
+   "category": "Mexicain",
+   "shelfCents": 479,
+   "platformCents": 575,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Tacos Steak",
+   "category": "Mexicain",
+   "shelfCents": 479,
+   "platformCents": 575,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Quesadillas Haricots Noirs",
+   "category": "Mexicain",
+   "shelfCents": 1149,
+   "platformCents": 1379,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burritos Haricots Noirs",
+   "category": "Mexicain",
+   "shelfCents": 849,
+   "platformCents": 1019,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burritos Bœuf",
+   "category": "Mexicain",
+   "shelfCents": 949,
+   "platformCents": 1139,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burritos Poulet",
+   "category": "Mexicain",
+   "shelfCents": 999,
+   "platformCents": 1199,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Burritos Steak",
+   "category": "Mexicain",
+   "shelfCents": 999,
+   "platformCents": 1199,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Nachos Haricots Noirs",
+   "category": "Mexicain",
+   "shelfCents": 1149,
+   "platformCents": 1379,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Nachos Fromage en Sauce",
+   "category": "Mexicain",
+   "shelfCents": 999,
+   "platformCents": 1199,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Lasagne",
+   "category": "Spaghetti / Lasagne",
+   "shelfCents": 1699,
+   "platformCents": 2039,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Spaghetti gratinée",
+   "category": "Spaghetti / Lasagne",
+   "shelfCents": 1599,
+   "platformCents": 1919,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Spaghetti régulière",
+   "category": "Spaghetti / Lasagne",
+   "shelfCents": 1199,
+   "platformCents": 1439,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Nutella",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheesecake Oreo",
+   "category": "Desserts",
+   "shelfCents": 825,
+   "platformCents": 990,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Skor",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Oréo",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 960,
+   "platformMatchesShelf": false
+  },
+  {
+   "name": "Gâteau Citron",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Carotte",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Amaretto",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Ferrero Rocher",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau Red Velvet",
+   "category": "Desserts",
+   "shelfCents": 799,
+   "platformCents": 959,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheesecake Fraise",
+   "category": "Desserts",
+   "shelfCents": 825,
+   "platformCents": 990,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheesecake Amaretto",
+   "category": "Desserts",
+   "shelfCents": 825,
+   "platformCents": 990,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheesecake Pistache",
+   "category": "Desserts",
+   "shelfCents": 825,
+   "platformCents": 990,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Crêpe",
+   "category": "Desserts",
+   "shelfCents": 1000,
+   "platformCents": 1200,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gaufre",
+   "category": "Desserts",
+   "shelfCents": 1300,
+   "platformCents": 1560,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Gâteau entier — au choix",
+   "category": "Desserts",
+   "shelfCents": 5895,
+   "platformCents": 7074,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cheesecake entier — au choix",
+   "category": "Desserts",
+   "shelfCents": 6000,
+   "platformCents": 7200,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Slush",
+   "category": "Breuvages",
+   "shelfCents": 342,
+   "platformCents": 410,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Root Beer",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "7UP",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Orange Crush",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Cream Soda",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Ginger Ale",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Coca-Cola / Coke",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Bouteille d'eau",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Pepsi",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Diet Pepsi",
+   "category": "Breuvages",
+   "shelfCents": 300,
+   "platformCents": 360,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "(1) PILON DE POULET",
+   "category": "EXTRA",
+   "shelfCents": 350,
+   "platformCents": 420,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "(1) AIL DE POULET",
+   "category": "EXTRA",
+   "shelfCents": 150,
+   "platformCents": 180,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "SALADE DE CHOUX",
+   "category": "EXTRA",
+   "shelfCents": 150,
+   "platformCents": 180,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "(2) FROMAGE FETA",
+   "category": "EXTRA",
+   "shelfCents": 279,
+   "platformCents": 399,
+   "platformMatchesShelf": false
+  },
+  {
+   "name": "Sauce extra",
+   "category": "EXTRA",
+   "shelfCents": 150,
+   "platformCents": 180,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Extra garniture — salades",
+   "category": "EXTRA",
+   "shelfCents": 350,
+   "platformCents": 420,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Extra sauce — burgers",
+   "category": "EXTRA",
+   "shelfCents": 100,
+   "platformCents": 120,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Extra pizza — Fromage",
+   "category": "EXTRA",
+   "shelfCents": 399,
+   "platformCents": 479,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Extra pizza — Garniture",
+   "category": "EXTRA",
+   "shelfCents": 200,
+   "platformCents": 240,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Extra pizza — Viande",
+   "category": "EXTRA",
+   "shelfCents": 399,
+   "platformCents": 479,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Substitution — petite poutine",
+   "category": "EXTRA",
+   "shelfCents": 400,
+   "platformCents": 480,
+   "platformMatchesShelf": true
+  },
+  {
+   "name": "Bol Choix du Chef — Salade régulière",
+   "category": "Bol Choix du Chef",
+   "shelfCents": 699,
+   "platformCents": 979,
+   "platformMatchesShelf": false
+  },
+  {
+   "name": "Bol Choix du Chef — Salade César",
+   "category": "Bol Choix du Chef",
+   "shelfCents": 899,
+   "platformCents": 1259,
+   "platformMatchesShelf": false
+  },
+  {
+   "name": "Bol Choix du Chef — Salade grecque",
+   "category": "Bol Choix du Chef",
+   "shelfCents": 1099,
+   "platformCents": 1539,
+   "platformMatchesShelf": false
+  }
+ ]
+}
