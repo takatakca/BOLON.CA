@@ -3,14 +3,38 @@ import { createHash } from "node:crypto";
 
 const hosts = ["bolon.ca", "www.bolon.ca"];
 const paths = [
-  "/", "/menu", "/locations", "/locations/ndg", "/locations/saint-leonard",
-  "/privacy.html", "/data-deletion.html", "/account", "/offers", "/track",
-  "/account/sign-in", "/account/sign-up", "/account/forgot-password",
-  "/healthz", "/sitemap.xml", "/robots.txt",
-  "/meal-listing", "/meal-listing/", "/meal-listing/?lang=es&tag=a&tag=b",
+  "/",
+  "/menu",
+  "/menu/",
+  "/marques",
+  "/order",
+  "/about",
+  "/contact",
+  "/gift-cards",
+  "/locations",
+  "/locations/ndg",
+  "/locations/saint-leonard",
+  "/privacy.html",
+  "/data-deletion.html",
+  "/account",
+  "/offers",
+  "/track",
+  "/account/sign-in",
+  "/account/sign-up",
+  "/account/forgot-password",
+  "/healthz",
+  "/sitemap.xml",
+  "/robots.txt",
+  "/meal-listing",
+  "/meal-listing/",
+  "/meal-listing/?lang=es&tag=a&tag=b",
 ];
 const shaPattern = /^[0-9a-f]{40}$/i;
-const clean = (value) => String(value ?? "").replace(/[\r\n\t]+/g, " ").trim().slice(0, 180);
+const clean = (value) =>
+  String(value ?? "")
+    .replace(/[\r\n\t]+/g, " ")
+    .trim()
+    .slice(0, 180);
 
 function observe(path, body) {
   if (path === "/healthz") {
@@ -39,7 +63,8 @@ function observe(path, body) {
   }
   if (path === "/robots.txt" || path.startsWith("/meal-listing")) return {};
   const title = clean(body.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]);
-  const visible = body.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, " ")
+  const visible = body
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, " ")
     .replace(/<[^>]*>/g, " ");
   return {
     title,
@@ -66,14 +91,19 @@ async function probe(host, path, method = "GET") {
       try {
         const target = new URL(rawLocation, url);
         // Do not follow or disclose query parameters on an external destination.
-        location = target.origin === url.origin ? target.pathname + target.search : "[external origin]";
+        location =
+          target.origin === url.origin ? target.pathname + target.search : "[external origin]";
       } catch {
         location = "[invalid]";
       }
     }
     return {
-      started, finished: new Date().toISOString(), method, url: url.href,
-      http: response.status, location,
+      started,
+      finished: new Date().toISOString(),
+      method,
+      url: url.href,
+      http: response.status,
+      location,
       contentType: clean(response.headers.get("content-type")),
       cacheControl: clean(response.headers.get("cache-control")),
       vary: clean(response.headers.get("vary")),
@@ -83,7 +113,11 @@ async function probe(host, path, method = "GET") {
     };
   } catch (error) {
     return {
-      started, finished: new Date().toISOString(), method, url: url.href, http: null,
+      started,
+      finished: new Date().toISOString(),
+      method,
+      url: url.href,
+      http: null,
       error: clean(error.cause?.code ?? error.name ?? "request failed"),
     };
   }
@@ -92,9 +126,15 @@ async function probe(host, path, method = "GET") {
 const all = [];
 for (const host of hosts) {
   const tasks = paths.map((path) => ({ path, method: "GET" }));
-  tasks.push(...paths.filter((path) => path.startsWith("/meal-listing")).map((path) => ({ path, method: "HEAD" })));
+  tasks.push(
+    ...paths
+      .filter((path) => path.startsWith("/meal-listing"))
+      .map((path) => ({ path, method: "HEAD" })),
+  );
   for (let i = 0; i < tasks.length; i += 4) {
-    const batch = await Promise.all(tasks.slice(i, i + 4).map(({ path, method }) => probe(host, path, method)));
+    const batch = await Promise.all(
+      tasks.slice(i, i + 4).map(({ path, method }) => probe(host, path, method)),
+    );
     for (const record of batch) {
       all.push(record);
       console.log(JSON.stringify(record));
@@ -102,13 +142,18 @@ for (const host of hosts) {
   }
 }
 const health = all.filter((x) => x.url.endsWith("/healthz"));
-const allHealthKnown = health.length === 2 && health.every((x) => x.http === 200 && x.sha && x.healthStatus === "ok");
-const converged = allHealthKnown && health[0].sha === health[1].sha && health[0].service === health[1].service;
-console.log(JSON.stringify({
-  kind: "summary", attempted: all.length,
-  httpResponses: all.filter((x) => x.http !== null).length,
-  healthProofs: health.filter((x) => x.http === 200 && x.sha).length,
-  converged: Boolean(converged),
-  fullLiveCertification: false,
-  note: "Read-only HTTP evidence only; no browser interactions, merchant transactions, or production change.",
-}));
+const allHealthKnown =
+  health.length === 2 && health.every((x) => x.http === 200 && x.sha && x.healthStatus === "ok");
+const converged =
+  allHealthKnown && health[0].sha === health[1].sha && health[0].service === health[1].service;
+console.log(
+  JSON.stringify({
+    kind: "summary",
+    attempted: all.length,
+    httpResponses: all.filter((x) => x.http !== null).length,
+    healthProofs: health.filter((x) => x.http === 200 && x.sha).length,
+    converged: Boolean(converged),
+    fullLiveCertification: false,
+    note: "Read-only HTTP evidence only; no browser interactions, merchant transactions, or production change.",
+  }),
+);
