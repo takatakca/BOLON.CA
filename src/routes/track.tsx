@@ -17,6 +17,7 @@ import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { CallbackSheet } from "@/components/support/callback-sheet";
 import { OrderTimeline } from "@/components/order/order-timeline";
+import { TrackingLookupFields } from "@/components/order/tracking-lookup-fields";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { trackExternalOrder, trackProviderSelected } from "@/lib/analytics";
 import { orderingChannels } from "@/config/external-presence";
@@ -187,21 +188,12 @@ function TrackPage() {
                 )}
               </p>
               <form onSubmit={handleLookup} className="mt-5 grid max-w-md gap-3">
-                <input
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  type="tel"
-                  placeholder={t(
-                    "Phone number used for the order",
-                    "Numéro utilisé pour la commande",
-                  )}
-                  className="h-10 border border-border bg-background px-3 text-sm focus-ppp"
-                />
-                <input
-                  value={code}
-                  onChange={(e) => setCode(e.target.value)}
-                  placeholder={t("Order code", "Code de commande")}
-                  className="h-10 border border-border bg-background px-3 text-sm focus-ppp"
+                <TrackingLookupFields
+                  lang={lang}
+                  phone={phone}
+                  code={code}
+                  onPhoneChange={setPhone}
+                  onCodeChange={setCode}
                 />
                 {lookupError && <p className="text-xs text-destructive">{lookupError}</p>}
                 {lookupTried && !lookupError && !foundOrder && (
@@ -267,21 +259,12 @@ function TrackPage() {
                 )}
               </p>
               <form onSubmit={handleLookup} className="mt-5 grid max-w-md gap-3">
-                <input
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  type="tel"
-                  placeholder={t(
-                    "Phone number used for the order",
-                    "Numéro utilisé pour la commande",
-                  )}
-                  className="h-10 border border-border bg-background px-3 text-sm focus-ppp"
-                />
-                <input
-                  value={code}
-                  onChange={(e) => setCode(e.target.value)}
-                  placeholder={t("Order code", "Code de commande")}
-                  className="h-10 border border-border bg-background px-3 text-sm focus-ppp"
+                <TrackingLookupFields
+                  lang={lang}
+                  phone={phone}
+                  code={code}
+                  onPhoneChange={setPhone}
+                  onCodeChange={setCode}
                 />
                 {lookupError && <p className="text-xs text-destructive">{lookupError}</p>}
                 {lookupTried && !lookupError && !foundOrder && (
