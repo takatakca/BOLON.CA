@@ -1,6 +1,6 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { summarizeHost } from "./bolon-evidence.mjs";
+import { summarizeHost, parseExpectedSha, assessRelease } from "./bolon-evidence.mjs";
 const host = "bolon.ca";
 const inventory = [
   "/",
@@ -84,4 +84,111 @@ test("HEAD must preserve repeated tags even when GET passes", () => {
   assert.deepEqual(summarizeHost(host, r).legacyFailures, [
     "HEAD /meal-listing/?lang=es&tag=a&tag=b",
   ]);
+});
+
+const target = "a".repeat(40);
+function releaseRows() {
+  const health = (phase) =>
+    get("/healthz", {
+      phase,
+      service: "bmbd",
+      healthStatus: "ok",
+      sha: target,
+      commit: target,
+      contentType: "application/json; charset=utf-8",
+    });
+  return [
+    ...[host, "www.bolon.ca"].flatMap((domain) =>
+      [
+        health("before"),
+        ...rows(),
+        get("/robots.txt"),
+        get("/menu/", { http: 307, location: "/menu" }),
+        health("after"),
+      ].map((row) => ({
+        ...row,
+        url: row.url.replace(host, domain),
+      })),
+    ),
+    ...["privacy.html", "data-deletion.html"].map((p) => ({
+      ...get("/" + p),
+      url: "https://bmbd.ca/" + p,
+      bmbdTitle: true,
+      bolonTitle: false,
+      bmbdVisibleMarker: true,
+      bolonVisibleMarker: false,
+    })),
+  ];
+}
+
+test("only an explicit full SHA enables the release check", () => {
+  assert.equal(parseExpectedSha([]), null);
+  assert.equal(parseExpectedSha(["--expect-sha", target.toUpperCase()]), target);
+  for (const args of [
+    ["--expect-sha"],
+    ["--expect-sha", "a".repeat(8)],
+    ["--expect-sha", "z".repeat(40)],
+    ["--expect-sha", target, "extra"],
+    ["--bad", target],
+  ])
+    assert.throws(() => parseExpectedSha(args));
+});
+
+test("both domains must serve the requested build before and after the checks", () => {
+  assert.equal(assessRelease(releaseRows(), target).passed, true);
+  const r = releaseRows();
+  const stale = assessRelease(r, "b".repeat(40));
+  assert.equal(stale.passed, false);
+  assert.equal(stale.healthFailures.length, 4);
+  const after = r.find((x) => x.phase === "after");
+  after.commit = after.sha = "b".repeat(40);
+  assert.deepEqual(assessRelease(r, target).healthFailures, ["bolon.ca after"]);
+});
+
+test("a duplicate, missing or ambiguous health result cannot prove the release", () => {
+  const r = releaseRows();
+  assert.equal(assessRelease(r.slice(1), target).passed, false);
+  assert.equal(assessRelease([r[0], ...r], target).passed, false);
+  for (const change of [
+    { service: "other" },
+    { healthStatus: "error" },
+    { http: 503 },
+    { commit: null },
+    { contentType: "text/html" },
+    { contentType: "application/jsonp" },
+  ])
+    assert.equal(assessRelease([{ ...r[0], ...change }, ...r.slice(1)], target).passed, false);
+});
+
+test("a matching SHA cannot compensate for a regression on either storefront", () => {
+  for (const [url, change] of [
+    ["https://www.bolon.ca/account", { bmbdVisibleMarker: true }],
+    ["https://bolon.ca/sitemap.xml", { sitemapCount: 10 }],
+    ["https://bolon.ca/meal-listing", { location: "/other" }],
+    ["https://bmbd.ca/privacy.html", { bolonVisibleMarker: true }],
+    ["https://bmbd.ca/data-deletion.html", { bmbdTitle: false }],
+  ]) {
+    const r = releaseRows();
+    Object.assign(
+      r.find((x) => x.url === url),
+      change,
+    );
+    assert.equal(assessRelease(r, target).passed, false);
+  }
+  assert.equal(assessRelease(releaseRows().slice(0, -1), target).passed, false);
+});
+
+test("incomplete auxiliary responses and incorrect menu redirects fail closed", () => {
+  for (const [path, patch] of [
+    ["/robots.txt", { http: null }],
+    ["/menu/", { http: 404 }],
+    ["/menu/", { location: "/other" }],
+  ]) {
+    const r = releaseRows();
+    Object.assign(
+      r.find((x) => x.url === "https://bolon.ca" + path),
+      patch,
+    );
+    assert.equal(assessRelease(r, target).passed, false);
+  }
 });

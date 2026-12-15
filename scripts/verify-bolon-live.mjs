@@ -1,8 +1,21 @@
 // Read-only public evidence, not a deployment or transactional test.
-import { summarizeHost } from "./bolon-evidence.mjs";
+import {
+  summarizeHost,
+  assessRelease,
+  parseExpectedSha,
+  controlPaths,
+  bolonHosts as hosts,
+} from "./bolon-evidence.mjs";
 import { createHash } from "node:crypto";
 
-const hosts = ["bolon.ca", "www.bolon.ca"];
+// With --expect-sha, exit 1 on a public release mismatch, 2 on invalid arguments.
+let expectedSha;
+try {
+  expectedSha = parseExpectedSha(process.argv.slice(2));
+} catch (error) {
+  console.error(error.message);
+  process.exit(2);
+}
 const paths = [
   "/",
   "/menu",
@@ -43,6 +56,10 @@ function observe(path, body) {
       const obj = JSON.parse(body);
       const revision = obj.commit ?? obj.release_sha ?? obj.sha ?? obj.version;
       return {
+        commit:
+          typeof obj.commit === "string" && shaPattern.test(obj.commit)
+            ? obj.commit.toLowerCase()
+            : null,
         healthStatus: clean(obj.status),
         service: clean(obj.service),
         sha: typeof revision === "string" && shaPattern.test(revision) ? revision : null,
@@ -71,6 +88,7 @@ function observe(path, body) {
   return {
     title,
     bolonTitle: /bol[oó]n/i.test(title),
+    bolonVisibleMarker: /\bbol[oó]n\b/i.test(visible),
     bmbdTitle: /\bBMBD\b|Bin Molle/i.test(title),
     bmbdVisibleMarker: /\bBMBD\b|Bin Molle/i.test(visible),
   };
@@ -94,7 +112,9 @@ async function probe(host, path, method = "GET") {
         const target = new URL(rawLocation, url);
         // Do not follow or disclose query parameters on an external destination.
         location =
-          target.origin === url.origin ? target.pathname + target.search : "[external origin]";
+          target.origin === url.origin
+            ? target.pathname + target.search + (target.hash ? "[fragment]" : "")
+            : "[external origin]";
       } catch {
         location = "[invalid]";
       }
@@ -126,8 +146,20 @@ async function probe(host, path, method = "GET") {
 }
 
 const all = [];
+function record(row) {
+  all.push(row);
+  console.log(JSON.stringify(row));
+}
+
+async function readHealth(phase) {
+  const results = await Promise.all(hosts.map((host) => probe(host, "/healthz")));
+  for (const row of results) record({ ...row, phase });
+}
+if (expectedSha) await readHealth("before");
 for (const host of hosts) {
-  const tasks = paths.map((path) => ({ path, method: "GET" }));
+  const tasks = paths
+    .filter((path) => !expectedSha || path !== "/healthz")
+    .map((path) => ({ path, method: "GET" }));
   tasks.push(
     ...paths
       .filter((path) => path.startsWith("/meal-listing"))
@@ -137,18 +169,22 @@ for (const host of hosts) {
     const batch = await Promise.all(
       tasks.slice(i, i + 4).map(({ path, method }) => probe(host, path, method)),
     );
-    for (const record of batch) {
-      all.push(record);
-      console.log(JSON.stringify(record));
-    }
+    for (const row of batch) record(row);
   }
 }
+if (expectedSha) {
+  for (const path of controlPaths) record(await probe("bmbd.ca", path));
+  await readHealth("after");
+}
+const release = expectedSha ? assessRelease(all, expectedSha) : null;
+if (release && !release.passed) process.exitCode = 1;
 const health = all.filter((x) => x.url.endsWith("/healthz"));
 const allHealthKnown =
-  health.length === 2 &&
+  health.length === (expectedSha ? 4 : 2) &&
   health.every((x) => x.http === 200 && x.sha && x.service && x.healthStatus === "ok");
 const converged =
-  allHealthKnown && health[0].sha === health[1].sha && health[0].service === health[1].service;
+  allHealthKnown &&
+  health.every((row) => row.sha === health[0].sha && row.service === health[0].service);
 console.log(
   JSON.stringify({
     kind: "summary",
@@ -157,6 +193,7 @@ console.log(
     healthProofs: health.filter((x) => x.http === 200 && x.sha).length,
     converged: Boolean(converged),
     hostReports: hosts.map((host) => summarizeHost(host, all)),
+    ...(release ? { release } : {}),
     fullLiveCertification: false,
     note: "Read-only HTTP evidence only; no browser interactions, merchant transactions, or production change.",
   }),
