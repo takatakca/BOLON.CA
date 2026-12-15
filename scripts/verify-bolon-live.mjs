@@ -1,4 +1,5 @@
 // Read-only public evidence, not a deployment or transactional test.
+import { summarizeHost } from "./bolon-evidence.mjs";
 import { createHash } from "node:crypto";
 
 const hosts = ["bolon.ca", "www.bolon.ca"];
@@ -54,6 +55,7 @@ function observe(path, body) {
     const urls = [...body.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/gi)].map((m) => {
       try {
         const u = new URL(m[1].trim());
+        if (u.href !== "https://bolon.ca" + u.pathname) return { invalid: true };
         return { host: u.hostname, path: u.pathname };
       } catch {
         return { invalid: true };
@@ -143,7 +145,8 @@ for (const host of hosts) {
 }
 const health = all.filter((x) => x.url.endsWith("/healthz"));
 const allHealthKnown =
-  health.length === 2 && health.every((x) => x.http === 200 && x.sha && x.healthStatus === "ok");
+  health.length === 2 &&
+  health.every((x) => x.http === 200 && x.sha && x.service && x.healthStatus === "ok");
 const converged =
   allHealthKnown && health[0].sha === health[1].sha && health[0].service === health[1].service;
 console.log(
@@ -153,6 +156,7 @@ console.log(
     httpResponses: all.filter((x) => x.http !== null).length,
     healthProofs: health.filter((x) => x.http === 200 && x.sha).length,
     converged: Boolean(converged),
+    hostReports: hosts.map((host) => summarizeHost(host, all)),
     fullLiveCertification: false,
     note: "Read-only HTTP evidence only; no browser interactions, merchant transactions, or production change.",
   }),
