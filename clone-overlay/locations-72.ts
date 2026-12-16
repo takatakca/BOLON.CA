@@ -6,7 +6,7 @@
  * `pending` sont « à venir » et n'ont aucune adresse publiée (jamais
  * inventée). Aucune référence fiscale n'est publiée ici.
  */
-import data from "@/data/locations-72.json";
+import data from "./locations-72.json";
 
 export interface Location72 {
   id: number;

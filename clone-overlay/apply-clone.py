@@ -24,8 +24,8 @@ assert os.path.isfile(os.path.join(OVERLAY, "locations-72.json")), "overlay miss
 def run(*a, **kw):
     subprocess.run(a, check=True, **kw)
 
-src = "/tmp/pppmtl-src"
-shutil.rmtree(src, ignore_errors=True)
+import tempfile
+src = tempfile.mkdtemp(prefix="brand-source-")
 run("git", "init", "-q", src)
 run("git", "-C", src, "remote", "add", "origin", "https://github.com/takatakca/pppmtl.git")
 run("git", "-C", src, "fetch", "-q", "--depth=1", "origin", PPP_SHA)
@@ -34,9 +34,7 @@ head = subprocess.check_output(["git", "-C", src, "rev-parse", "HEAD"], text=Tru
 assert head == PPP_SHA, head
 print("pppmtl source", head)
 
-preserve = "/tmp/clone-preserve"
-shutil.rmtree(preserve, ignore_errors=True)
-os.makedirs(preserve)
+preserve = tempfile.mkdtemp(prefix="brand-preserve-")
 for p in ["COMPANY-INFORMATION.md", "docs"]:
     full = os.path.join(ROOT, p)
     if os.path.isdir(full):
@@ -81,14 +79,6 @@ if os.path.isdir(os.path.join(preserve, "docs")):
 
 shutil.copy2(os.path.join(OVERLAY, "locations-72.json"),
              os.path.join(ROOT, "src/data/locations-72.json"))
-shutil.copy2(os.path.join(OVERLAY, "locations-72.ts"),
-             os.path.join(ROOT, "src/config/locations-72.ts"))
-shutil.copy2(os.path.join(OVERLAY, "locations-72.test.ts"),
-             os.path.join(ROOT, "src/config/locations-72.test.ts"))
-os.makedirs(os.path.join(ROOT, "src/components/locations"), exist_ok=True)
-shutil.copy2(os.path.join(OVERLAY, "locations-72-section.tsx"),
-             os.path.join(ROOT, "src/components/locations/locations-72-section.tsx"))
-
 def patch(path, old, new, count=1):
     p = os.path.join(ROOT, path)
     s = open(p).read()
@@ -98,15 +88,8 @@ def patch(path, old, new, count=1):
 
 p = os.path.join(ROOT, "src/routes/locations.index.tsx")
 s = open(p).read()
-assert "Locations72Section" not in s
-lines = s.split("\n")
-last = max(i for i, l in enumerate(lines[:30]) if l.startswith("import "))
-lines.insert(last + 1,
-             'import { Locations72Section } from "@/components/locations/locations-72-section";')
-s = "\n".join(lines)
-assert s.count("      </main>") == 1
-open(p, "w").write(s.replace("      </main>", "        <Locations72Section />\n      </main>"))
-print("patched locations.index.tsx")
+# Pinned source already includes this section and tests.
+assert s.count("<Locations72Section />") == 1
 
 patch("src/config/brands.ts", 'export const DEFAULT_BRAND_ID: BrandId = "ppp";',
       f'export const DEFAULT_BRAND_ID: BrandId = "{BRAND_ID}";')
@@ -118,18 +101,10 @@ for old in ['expect(resolveBrandId("")).toBe("ppp");',
     patch("src/lib/brand/__tests__/brands.test.ts", old,
           old.replace('"ppp"', f'"{BRAND_ID}"'))
 
-patch("src/config/locations-directory.test.tsx",
-      'import { restaurantLocations } from "@/config/locations";',
-      'import { restaurantLocations } from "@/config/locations";\n'
-      'import { locations72 } from "@/config/locations-72";')
-patch("src/config/locations-directory.test.tsx",
-      "expect(cards).toHaveLength(restaurantLocations.length);",
-      "expect(cards).toHaveLength(restaurantLocations.length + locations72.length);")
-
 patch("eslint.config.js", 'ignores: ["dist", ".output", ".vinxi", "mobile"]',
       'ignores: ["dist", ".output", ".vinxi", "mobile", "legacy-2026-12-14"]')
 patch("package.json", '"test": "vitest run"',
-      '"test": "vitest run --exclude legacy-2026-12-14/**"')
+      '"test": "vitest run --exclude legacy-2026-12-14"')
 
 for tpl, dst in [("Dockerfile.tpl", "Dockerfile"),
                  ("ci.yml.tpl", ".github/workflows/ci.yml"),

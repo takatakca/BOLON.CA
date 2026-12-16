@@ -1,0 +1,50 @@
+name: Verify Café Bolon candidate
+on:
+  pull_request:
+    branches: [main]
+    paths: ['clone-overlay/**', '.github/workflows/verify-brand.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - name: Test the overlay in a separate checkout
+        env:
+          CLONE_BRAND_ID: bolon
+          CLONE_BRAND_NAME: Café Bolon
+          CLONE_REPO: BOLON.CA
+          CLONE_SITE_URL: https://bolon.ca
+        run: |
+          set -euo pipefail
+          app="$(mktemp -d)"
+          git archive HEAD | tar -x -C "$app"
+          cd "$app"
+          git init -q
+          python3 clone-overlay/apply-clone.py
+          cmp COMPANY-INFORMATION.md "$GITHUB_WORKSPACE/COMPANY-INFORMATION.md"
+          bun install --frozen-lockfile
+          NITRO_PRESET=node-server bun run build
+          bun run typecheck
+          bun run lint
+          bun run test
+  public-observation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Report public service identity and menu size without transactions
+        shell: bash
+        run: |
+          set -euo pipefail
+          for host in bolon.ca www.bolon.ca; do
+            echo "$host"
+            curl -fsS --max-time 25 "https://$host/healthz" | jq -c '{service,commit,status}'
+            curl -fsS --max-time 25 "https://$host/api/mobile/v1/catalog" | jq -c '{brands:[.brands[]?.id],items:(.items|length),locations:[.locations[]?.id]}'
+          done
