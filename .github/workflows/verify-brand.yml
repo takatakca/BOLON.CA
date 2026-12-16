@@ -110,7 +110,9 @@ jobs:
         env:
           PPP_TEST_DATABASE_URL: postgres://ppp_ci_role:ppp-ci-tenant-test-password@127.0.0.1:5432/postgres
         working-directory: ${{ env.CANDIDATE_DIR }}
-        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts src/lib/orders/__tests__/production-readiness.pg.test.ts src/lib/delivery/__tests__/dispatch.pg.test.ts src/lib/payments/__tests__/interac.pg.test.ts src/lib/payments/bmo/__tests__/bmo.pg.test.ts
+        # Existing Café Bolon tests run against their own code in Café Bolon CI.
+        # Limit this second suite to the generated app so aliases never cross trees.
+        run: bunx vitest run --exclude legacy-2026-12-14 src/lib/orders/__tests__/durable-orders.pg.test.ts src/lib/orders/__tests__/production-readiness.pg.test.ts src/lib/delivery/__tests__/dispatch.pg.test.ts src/lib/payments/__tests__/interac.pg.test.ts src/lib/payments/bmo/__tests__/bmo.pg.test.ts
   public-observation:
     runs-on: ubuntu-latest
     timeout-minutes: 4
