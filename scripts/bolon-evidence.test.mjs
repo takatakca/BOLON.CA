@@ -204,7 +204,10 @@ test("conflicting route evidence fails in either order without mixing hosts or m
   ]) {
     const good = releaseRows();
     const bad = { url, method, http: 503 };
-    for (const sample of [[...good, bad], [bad, ...good]]) {
+    for (const sample of [
+      [...good, bad],
+      [bad, ...good],
+    ]) {
       assert.equal(assessRelease(sample, target).passed, false, method + " " + url);
     }
   }
@@ -223,7 +226,13 @@ test("partial brand observations cannot count as explicit negative markers", () 
 });
 
 test("incomplete sitemap evidence fails without throwing or trusting the count alone", () => {
-  for (const urls of [null, undefined, {}, [null], [...inventory.map((path) => ({ host, path })), null]]) {
+  for (const urls of [
+    null,
+    undefined,
+    {},
+    [null],
+    [...inventory.map((path) => ({ host, path })), null],
+  ]) {
     const sample = releaseRows();
     sample.find((row) => row.url === "https://bolon.ca/sitemap.xml").sitemapUrls = urls;
     assert.equal(assessRelease(sample, target).passed, false);

@@ -36,8 +36,7 @@ function uniqueRoute(rows, url, method = "GET") {
 }
 
 export function summarizeHost(host, rows) {
-  const find = (path, method = "GET") =>
-    uniqueRoute(rows, "https://" + host + path, method);
+  const find = (path, method = "GET") => uniqueRoute(rows, "https://" + host + path, method);
   const sitemap = find("/sitemap.xml");
   const sitemapMatches =
     sitemap?.http === 200 &&
