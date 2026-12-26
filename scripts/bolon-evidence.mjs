@@ -29,22 +29,34 @@ const brandPaths = [
 ];
 const legacy = ["/meal-listing", "/meal-listing/", "/meal-listing/?lang=es&tag=a&tag=b"];
 
+// Match one observation per method and URL. Health checks also have a phase.
+function uniqueRoute(rows, url, method = "GET") {
+  const matches = rows.filter((row) => row.method === method && row.url === url);
+  return matches.length === 1 ? matches[0] : undefined;
+}
+
 export function summarizeHost(host, rows) {
-  const find = (path, method = "GET") =>
-    rows.find((x) => x.method === method && x.url === "https://" + host + path);
+  const find = (path, method = "GET") => uniqueRoute(rows, "https://" + host + path, method);
   const sitemap = find("/sitemap.xml");
   const sitemapMatches =
     sitemap?.http === 200 &&
     sitemap.sitemapCount === inventory.length &&
+    Array.isArray(sitemap.sitemapUrls) &&
+    sitemap.sitemapUrls.length === inventory.length &&
     inventory.every((path) =>
       sitemap.sitemapUrls.some(
-        (entry) => entry.host === "bolon.ca" && entry.path === path && !entry.invalid,
+        (entry) => entry?.host === "bolon.ca" && entry.path === path && !entry.invalid,
       ),
     );
   const sitemapUnavailable = inventory.filter((path) => find(path)?.http !== 200);
   const brandIssues = brandPaths.filter((path) => {
     const row = find(path);
-    return row?.http !== 200 || !row.bolonTitle || row.bmbdTitle || row.bmbdVisibleMarker;
+    return (
+      row?.http !== 200 ||
+      row.bolonTitle !== true ||
+      row.bmbdTitle !== false ||
+      row.bmbdVisibleMarker !== false
+    );
   });
   const legacyFailures = [];
   for (const method of ["GET", "HEAD"])
@@ -90,18 +102,17 @@ export function assessRelease(rows, expectedSha) {
     }
   }
   const controlFailures = controlPaths.filter((path) => {
-    const r = rows.find((r) => r.method === "GET" && r.url === "https://bmbd.ca" + path);
+    const r = uniqueRoute(rows, "https://bmbd.ca" + path);
     return (
       r?.http !== 200 ||
-      !r.bmbdTitle ||
-      !r.bmbdVisibleMarker ||
-      r.bolonTitle ||
+      r.bmbdTitle !== true ||
+      r.bmbdVisibleMarker !== true ||
+      r.bolonTitle !== false ||
       r.bolonVisibleMarker !== false
     );
   });
   const routesPassed = bolonHosts.every((host) => {
-    const get = (path) =>
-      rows.find((row) => row.method === "GET" && row.url === "https://" + host + path);
+    const get = (path) => uniqueRoute(rows, "https://" + host + path);
     const menu = get("/menu/");
     if (
       get("/robots.txt")?.http !== 200 ||
